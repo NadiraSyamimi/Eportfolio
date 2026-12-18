@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,15 +8,10 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <style>
-
-        /* COLOUR PALETTE */
-
         :root {
             --primary: #794653;
             --secondary: #B78491;
@@ -159,7 +155,7 @@
             cursor: pointer;
         }
 
-        /* HOME SECTION */
+        /* HOME */
 
         .hero {
             min-height: 78vh;
@@ -669,7 +665,7 @@
             border-top: 1px solid var(--border);
         }
 
-        /* CGPA CARD */
+        /* CGPA */
 
         .cgpa-card {
             margin-top: 35px;
@@ -732,12 +728,11 @@
             border-top: 3px solid var(--secondary);
             padding: 30px;
             overflow: hidden;
-            transition: transform 0.3s ease,
-                        box-shadow 0.3s ease,
-                        border-color 0.3s ease;
+            transition: 0.3s ease;
         }
 
-        .career-card:hover {
+        .career-card:hover,
+        .future-card:hover {
             transform: translateY(-6px);
             box-shadow: 0 15px 35px rgba(121,70,83,0.12);
             border-color: var(--secondary);
@@ -770,13 +765,15 @@
             line-height: 1;
         }
 
-        .career-card h3 {
+        .career-card h3,
+        .future-card h3 {
             color: var(--primary);
             font-size: 20px;
             margin-bottom: 15px;
         }
 
-        .career-card p {
+        .career-card p,
+        .future-card p {
             color: var(--muted);
             font-size: 14px;
             line-height: 1.8;
@@ -852,15 +849,7 @@
             overflow: hidden;
             padding: 32px;
             border-top: 3px solid var(--secondary);
-            transition: transform 0.3s ease,
-                        box-shadow 0.3s ease,
-                        border-color 0.3s ease;
-        }
-
-        .future-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 15px 35px rgba(121,70,83,0.12);
-            border-color: var(--secondary);
+            transition: 0.3s ease;
         }
 
         .future-icon {
@@ -879,18 +868,6 @@
         .future-card:hover .future-icon {
             background: var(--primary);
             color: white;
-        }
-
-        .future-card h3 {
-            color: var(--primary);
-            font-size: 20px;
-            margin-bottom: 15px;
-        }
-
-        .future-card p {
-            font-size: 14px;
-            color: var(--muted);
-            line-height: 1.8;
         }
 
         /* SKILLS AND GAPS */
@@ -1004,7 +981,7 @@
             margin: auto;
         }
 
-        /* PERSONAL CAREER DEVELOPMENT PLAN */
+        /* DEVELOPMENT PLAN */
 
         .roadmap {
             position: relative;
@@ -1184,9 +1161,7 @@
             box-shadow: var(--shadow);
             display: flex;
             flex-direction: column;
-            transition: transform 0.3s ease,
-                        box-shadow 0.3s ease,
-                        border-color 0.3s ease;
+            transition: 0.3s ease;
         }
 
         .achievement-card:hover {
@@ -1200,11 +1175,7 @@
             height: 245px;
             margin: 15px 15px 0;
             border-radius: 7px;
-            background: linear-gradient(
-                135deg,
-                #F8EEF1,
-                #EEDCE2
-            );
+            background: linear-gradient(135deg,#F8EEF1,#EEDCE2);
             overflow: hidden;
             display: flex;
             flex-direction: column;
@@ -1384,7 +1355,155 @@
             font-size: 14px;
         }
 
-        /* CONTENT PLACEHOLDERS */
+        /* PERSONAL REFLECTION - NEW SECTION */
+
+        .reflection-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .reflection-card {
+            position: relative;
+            display: flex;
+            align-items: flex-start;
+            gap: 25px;
+            background: white;
+            padding: 32px;
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--secondary);
+            border-radius: 9px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease,
+                        border-color 0.3s ease;
+        }
+
+        .reflection-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 35px rgba(121,70,83,0.10);
+            border-color: var(--secondary);
+        }
+
+        .reflection-icon {
+            width: 65px;
+            height: 65px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            background: var(--blush);
+            color: var(--primary);
+            border-radius: 10px;
+            font-size: 26px;
+            transition: 0.3s ease;
+        }
+
+        .reflection-card:hover .reflection-icon {
+            background: var(--primary);
+            color: white;
+        }
+
+        .reflection-content {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .reflection-label {
+            display: block;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--secondary);
+            text-transform: uppercase;
+            margin-bottom: 7px;
+        }
+
+        .reflection-content h3 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 25px;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .reflection-content p {
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .reflection-quote {
+            position: relative;
+            overflow: hidden;
+            margin-top: 35px;
+            padding: 50px 35px;
+            border-radius: 10px;
+            background: linear-gradient(135deg,#794653,#A66E7D);
+            color: white;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(121,70,83,0.15);
+        }
+
+        .reflection-quote::before {
+            content: '';
+            position: absolute;
+            width: 220px;
+            height: 220px;
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 50%;
+            top: -110px;
+            left: -60px;
+            pointer-events: none;
+        }
+
+        .reflection-quote::after {
+            content: '';
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 50%;
+            bottom: -140px;
+            right: -50px;
+            pointer-events: none;
+        }
+
+        .reflection-quote i {
+            font-size: 35px;
+            color: #E8CDD5;
+            margin-bottom: 22px;
+        }
+
+        .reflection-quote blockquote {
+            position: relative;
+            z-index: 1;
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(22px,3vw,32px);
+            font-weight: 400;
+            font-style: italic;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .reflection-quote-line {
+            width: 45px;
+            height: 2px;
+            background: #E8CDD5;
+            margin: 22px auto;
+        }
+
+        .reflection-quote span {
+            display: block;
+            color: #F5E9EC;
+            font-size: 10px;
+            letter-spacing: 2.5px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        /* CONTENT PLACEHOLDER */
 
         .content-placeholder {
             background: white;
@@ -1473,7 +1592,6 @@
         /* RESPONSIVE DESIGN */
 
         @media (max-width: 1200px) {
-
             .menu-toggle {
                 display: block;
             }
@@ -1504,7 +1622,6 @@
         }
 
         @media (max-width: 800px) {
-
             .hero {
                 padding: 60px 0;
             }
@@ -1551,7 +1668,6 @@
         }
 
         @media (max-width: 600px) {
-
             .current-skills-grid,
             .achievements-grid {
                 grid-template-columns: 1fr;
@@ -1638,10 +1754,33 @@
                 align-items: flex-start;
                 padding: 20px;
             }
+
+            .reflection-card {
+                flex-direction: column;
+                gap: 18px;
+                padding: 24px;
+            }
+
+            .reflection-icon {
+                width: 52px;
+                height: 52px;
+                font-size: 22px;
+            }
+
+            .reflection-content h3 {
+                font-size: 22px;
+            }
+
+            .reflection-content p {
+                font-size: 14px;
+            }
+
+            .reflection-quote {
+                padding: 35px 24px;
+            }
         }
 
         @media (max-width: 500px) {
-
             .container {
                 width: 90%;
             }
@@ -1704,7 +1843,6 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
-
             html {
                 scroll-behavior: auto;
             }
@@ -1717,7 +1855,6 @@
                 animation: none;
             }
         }
-
     </style>
 </head>
 
@@ -1726,18 +1863,15 @@
     <!-- NAVIGATION -->
 
     <header>
-
         <div class="navbar">
 
             <a href="#home" class="brand">
-
                 <div class="brand-logo">NS.</div>
 
                 <div class="brand-text">
                     E-PORTFOLIO
                     <span>CSA30203</span>
                 </div>
-
             </a>
 
             <button class="menu-toggle"
@@ -1745,13 +1879,10 @@
                     aria-label="Toggle navigation"
                     aria-expanded="false"
                     aria-controls="navMenu">
-
                 <i class="fa-solid fa-bars"></i>
-
             </button>
 
             <nav id="navMenu" aria-label="Main navigation">
-
                 <a href="#home" class="active">Home</a>
                 <a href="#about">About</a>
                 <a href="#education">Education</a>
@@ -1763,19 +1894,16 @@
                 <a href="#achievements">Achievements</a>
                 <a href="#reflection">Reflection</a>
                 <a href="#references">References</a>
-
             </nav>
 
         </div>
-
     </header>
 
     <main>
 
-        <!-- HOME SECTION -->
+        <!-- HOME -->
 
         <section class="hero" id="home">
-
             <div class="container hero-grid">
 
                 <div class="hero-content">
@@ -1811,7 +1939,6 @@
                     </p>
 
                     <div class="hero-buttons">
-
                         <a href="#about" class="btn btn-primary">
                             Explore Portfolio
                             <i class="fa-solid fa-arrow-right"></i>
@@ -1820,7 +1947,6 @@
                         <a href="#selected-career" class="btn btn-outline">
                             Career Aspiration
                         </a>
-
                     </div>
 
                 </div>
@@ -1828,11 +1954,9 @@
                 <div class="profile-panel">
 
                     <div class="profile-ring">
-
                         <img src="passport%20nadira.jpg"
                              alt="Wan Nur Nadira Syamimi"
                              class="profile-photo">
-
                     </div>
 
                     <div class="profile-caption">
@@ -1846,70 +1970,47 @@
                 </div>
 
             </div>
-
         </section>
 
         <!-- INFORMATION STRIP -->
 
         <div class="info-strip">
-
             <div class="container info-grid">
 
                 <div class="info-item">
-
                     <i class="fa-solid fa-graduation-cap"></i>
-
                     <small>Academic Programme</small>
-
                     <h3>Computer Science</h3>
-
                 </div>
 
                 <div class="info-item">
-
                     <i class="fa-solid fa-network-wired"></i>
-
                     <small>Specialisation</small>
-
                     <h3>Computer Network Security</h3>
-
                 </div>
 
                 <div class="info-item">
-
                     <i class="fa-solid fa-shield-halved"></i>
-
                     <small>Career Aspiration</small>
-
                     <h3>Cybersecurity Analyst</h3>
-
                 </div>
 
             </div>
-
         </div>
 
         <!-- ABOUT ME -->
 
         <section class="section" id="about">
-
             <div class="container">
 
                 <div class="section-heading">
-
-                    <span class="section-number">
-                        01 / Introduction
-                    </span>
-
+                    <span class="section-number">01 / Introduction</span>
                     <h2>About Me</h2>
-
                     <p>
                         An introduction to my academic journey,
                         personal interests and career aspirations.
                     </p>
-
                     <div class="heading-line"></div>
-
                 </div>
 
                 <div class="about-grid">
@@ -1974,8 +2075,6 @@
                         </p>
 
                     </article>
-
-                    <!-- PERSONAL PROFILE -->
 
                     <div class="personal-details">
 
@@ -2054,7 +2153,6 @@
                         </div>
 
                     </div>
-
                 </div>
 
                 <!-- AREAS OF INTEREST -->
@@ -2062,20 +2160,13 @@
                 <div class="interests-section">
 
                     <div class="section-heading">
-
-                        <span class="section-number">
-                            What Inspires Me
-                        </span>
-
+                        <span class="section-number">What Inspires Me</span>
                         <h2>My Areas of Interest</h2>
-
                         <p>
                             Exploring the connection between
                             technology, development and security.
                         </p>
-
                         <div class="heading-line"></div>
-
                     </div>
 
                     <div class="interests-grid">
@@ -2096,19 +2187,9 @@
                             </p>
 
                             <div class="interest-tags">
-
-                                <span class="interest-tag">
-                                    Cybersecurity
-                                </span>
-
-                                <span class="interest-tag">
-                                    Network Protection
-                                </span>
-
-                                <span class="interest-tag">
-                                    Secure Communication
-                                </span>
-
+                                <span class="interest-tag">Cybersecurity</span>
+                                <span class="interest-tag">Network Protection</span>
+                                <span class="interest-tag">Secure Communication</span>
                             </div>
 
                         </article>
@@ -2129,19 +2210,9 @@
                             </p>
 
                             <div class="interest-tags">
-
-                                <span class="interest-tag">
-                                    Programming
-                                </span>
-
-                                <span class="interest-tag">
-                                    Web Development
-                                </span>
-
-                                <span class="interest-tag">
-                                    System Design
-                                </span>
-
+                                <span class="interest-tag">Programming</span>
+                                <span class="interest-tag">Web Development</span>
+                                <span class="interest-tag">System Design</span>
                             </div>
 
                         </article>
@@ -2149,51 +2220,36 @@
                     </div>
 
                     <div class="personal-quote">
-
                         <i class="fa-solid fa-quote-left"></i>
-
                         <p>
                             Learn continuously, develop creatively
                             and build securely.
                         </p>
-
                     </div>
 
                 </div>
 
             </div>
-
         </section>
 
         <!-- ACADEMIC BACKGROUND -->
 
         <section class="section section-alt" id="education">
-
             <div class="container">
 
                 <div class="section-heading">
-
-                    <span class="section-number">
-                        02 / Education
-                    </span>
-
+                    <span class="section-number">02 / Education</span>
                     <h2>Academic Background</h2>
-
                     <p>
                         My educational journey and academic foundation
                         in computer science and technology.
                     </p>
-
                     <div class="heading-line"></div>
-
                 </div>
 
                 <div class="timeline">
 
-                    <!-- DEGREE -->
-
                     <div class="timeline-item">
-
                         <div class="timeline-dot"></div>
 
                         <article class="card education-card">
@@ -2216,9 +2272,7 @@
 
                                 <div>
                                     <i class="fa-solid fa-building-columns"></i>
-                                    <span>
-                                        Universiti Sultan Zainal Abidin (UniSZA)
-                                    </span>
+                                    <span>Universiti Sultan Zainal Abidin (UniSZA)</span>
                                 </div>
 
                                 <div>
@@ -2259,33 +2313,16 @@
                             </div>
 
                             <div class="interest-tags">
-
-                                <span class="interest-tag">
-                                    Network Security
-                                </span>
-
-                                <span class="interest-tag">
-                                    Cybersecurity
-                                </span>
-
-                                <span class="interest-tag">
-                                    Computer Networking
-                                </span>
-
-                                <span class="interest-tag">
-                                    System Development
-                                </span>
-
+                                <span class="interest-tag">Network Security</span>
+                                <span class="interest-tag">Cybersecurity</span>
+                                <span class="interest-tag">Computer Networking</span>
+                                <span class="interest-tag">System Development</span>
                             </div>
 
                         </article>
-
                     </div>
 
-                    <!-- DIPLOMA -->
-
                     <div class="timeline-item">
-
                         <div class="timeline-dot"></div>
 
                         <article class="card education-card">
@@ -2304,9 +2341,7 @@
 
                                 <div>
                                     <i class="fa-solid fa-building-columns"></i>
-                                    <span>
-                                        Universiti Sultan Zainal Abidin (UniSZA)
-                                    </span>
+                                    <span>Universiti Sultan Zainal Abidin (UniSZA)</span>
                                 </div>
 
                                 <div>
@@ -2340,12 +2375,9 @@
                             </div>
 
                         </article>
-
                     </div>
 
                 </div>
-
-                <!-- CGPA -->
 
                 <div class="cgpa-card">
 
@@ -2368,30 +2400,21 @@
                 </div>
 
             </div>
-
         </section>
 
         <!-- CAREER EXPLORATION -->
 
         <section class="section" id="career">
-
             <div class="container">
 
                 <div class="section-heading">
-
-                    <span class="section-number">
-                        03 / Career Research
-                    </span>
-
+                    <span class="section-number">03 / Career Research</span>
                     <h2>Career Exploration</h2>
-
                     <p>
                         Exploring career opportunities that align with
                         my academic background and personal interests.
                     </p>
-
                     <div class="heading-line"></div>
-
                 </div>
 
                 <div class="career-grid">
@@ -2399,13 +2422,10 @@
                     <article class="card career-card">
 
                         <div class="career-card-header">
-
                             <div class="career-icon">
                                 <i class="fa-solid fa-shield-halved"></i>
                             </div>
-
                             <span class="career-number">01</span>
-
                         </div>
 
                         <h3>Cybersecurity Analyst</h3>
@@ -2421,13 +2441,10 @@
                     <article class="card career-card">
 
                         <div class="career-card-header">
-
                             <div class="career-icon">
                                 <i class="fa-solid fa-network-wired"></i>
                             </div>
-
                             <span class="career-number">02</span>
-
                         </div>
 
                         <h3>Network Security Engineer</h3>
@@ -2443,13 +2460,10 @@
                     <article class="card career-card">
 
                         <div class="career-card-header">
-
                             <div class="career-icon">
                                 <i class="fa-solid fa-code"></i>
                             </div>
-
                             <span class="career-number">03</span>
-
                         </div>
 
                         <h3>Software Developer</h3>
@@ -2465,30 +2479,21 @@
                 </div>
 
             </div>
-
         </section>
 
         <!-- SELECTED CAREER -->
 
         <section class="section section-alt" id="selected-career">
-
             <div class="container">
 
                 <div class="section-heading">
-
-                    <span class="section-number">
-                        04 / Career Direction
-                    </span>
-
+                    <span class="section-number">04 / Career Direction</span>
                     <h2>Selected Career</h2>
-
                     <p>
                         My chosen career pathway in the
                         cybersecurity industry.
                     </p>
-
                     <div class="heading-line"></div>
-
                 </div>
 
                 <article class="card selected-career-card">
@@ -2529,30 +2534,21 @@
                 </article>
 
             </div>
-
         </section>
 
         <!-- FUTURE PROSPECTS -->
 
         <section class="section" id="future">
-
             <div class="container">
 
                 <div class="section-heading">
-
-                    <span class="section-number">
-                        05 / Industry Outlook
-                    </span>
-
+                    <span class="section-number">05 / Industry Outlook</span>
                     <h2>Future Prospects</h2>
-
                     <p>
                         Exploring future opportunities in the
                         cybersecurity industry.
                     </p>
-
                     <div class="heading-line"></div>
-
                 </div>
 
                 <div class="future-grid">
@@ -2608,101 +2604,72 @@
                 </div>
 
             </div>
-
         </section>
 
         <!-- SKILLS AND GAPS -->
 
         <section class="section section-alt" id="skills">
-
             <div class="container">
 
                 <div class="section-heading">
-
-                    <span class="section-number">
-                        06 / Competencies
-                    </span>
-
+                    <span class="section-number">06 / Competencies</span>
                     <h2>Skills &amp; Gaps</h2>
-
                     <p>
                         Understanding my strengths and identifying
                         areas for improvement.
                     </p>
-
                     <div class="heading-line"></div>
-
                 </div>
 
-                <h3 class="skills-subheading">
-                    Current Skills
-                </h3>
+                <h3 class="skills-subheading">Current Skills</h3>
 
                 <div class="current-skills-grid">
 
                     <article class="card current-skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-shield-halved"></i>
                         </div>
-
                         <h3>Cybersecurity</h3>
-
                         <p>
                             Understanding security principles,
                             cyber threats and system protection.
                         </p>
-
                     </article>
 
                     <article class="card current-skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-code"></i>
                         </div>
-
                         <h3>Programming</h3>
-
                         <p>
                             Applying programming concepts
                             to software development.
                         </p>
-
                     </article>
 
                     <article class="card current-skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-desktop"></i>
                         </div>
-
                         <h3>System Development</h3>
-
                         <p>
                             Designing and developing
                             functional computing systems.
                         </p>
-
                     </article>
 
                     <article class="card current-skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-database"></i>
                         </div>
-
                         <h3>Database Management</h3>
-
                         <p>
                             Understanding database structures
                             and data management.
                         </p>
-
                     </article>
 
                 </div>
-
-                <!-- SKILLS GAP ANALYSIS -->
 
                 <div class="gap-panel">
 
@@ -2720,14 +2687,11 @@
                         </div>
 
                         <div>
-
                             <h4>Computer Networking</h4>
-
                             <p>
                                 Strengthen my understanding of network
                                 protocols, routing and switching.
                             </p>
-
                         </div>
 
                     </div>
@@ -2739,14 +2703,11 @@
                         </div>
 
                         <div>
-
                             <h4>Network Configuration</h4>
-
                             <p>
                                 Improve practical skills in network
                                 configuration and troubleshooting.
                             </p>
-
                         </div>
 
                     </div>
@@ -2758,14 +2719,11 @@
                         </div>
 
                         <div>
-
                             <h4>Advanced Cybersecurity</h4>
-
                             <p>
                                 Further develop practical skills in
                                 threat analysis and incident response.
                             </p>
-
                         </div>
 
                     </div>
@@ -2773,48 +2731,34 @@
                 </div>
 
                 <div class="skills-reflection">
-
                     <i class="fa-solid fa-quote-left"></i>
-
                     <p>
                         While I am more confident in cybersecurity,
                         I recognise the importance of strengthening
                         my networking knowledge to become a
                         well-rounded Cybersecurity Analyst.
                     </p>
-
                 </div>
 
             </div>
-
         </section>
 
         <!-- PERSONAL CAREER DEVELOPMENT PLAN -->
 
         <section class="section" id="development">
-
             <div class="container">
 
                 <div class="section-heading">
-
-                    <span class="section-number">
-                        07 / Professional Growth
-                    </span>
-
+                    <span class="section-number">07 / Professional Growth</span>
                     <h2>Personal Career Development Plan</h2>
-
                     <p>
                         My roadmap towards becoming a
                         Cybersecurity Analyst.
                     </p>
-
                     <div class="heading-line"></div>
-
                 </div>
 
                 <div class="roadmap">
-
-                    <!-- SHORT-TERM GOALS -->
 
                     <div class="roadmap-item">
 
@@ -2829,57 +2773,35 @@
                                 </div>
 
                                 <div>
-
                                     <span class="roadmap-label">
                                         Short-Term Goals
                                     </span>
-
                                     <h3>During University Studies</h3>
-
                                 </div>
 
                             </div>
 
                             <ul class="roadmap-goals">
-
                                 <li>
                                     <i class="fa-solid fa-circle-check"></i>
-                                    <span>
-                                        Strengthen computer networking
-                                        fundamentals.
-                                    </span>
+                                    <span>Strengthen computer networking fundamentals.</span>
                                 </li>
-
                                 <li>
                                     <i class="fa-solid fa-circle-check"></i>
-                                    <span>
-                                        Improve network configuration
-                                        and troubleshooting skills.
-                                    </span>
+                                    <span>Improve network configuration and troubleshooting skills.</span>
                                 </li>
-
                                 <li>
                                     <i class="fa-solid fa-circle-check"></i>
-                                    <span>
-                                        Gain practical experience with
-                                        cybersecurity tools.
-                                    </span>
+                                    <span>Gain practical experience with cybersecurity tools.</span>
                                 </li>
-
                                 <li>
                                     <i class="fa-solid fa-circle-check"></i>
-                                    <span>
-                                        Successfully complete my degree.
-                                    </span>
+                                    <span>Successfully complete my degree.</span>
                                 </li>
-
                             </ul>
 
                         </article>
-
                     </div>
-
-                    <!-- MEDIUM-TERM GOALS -->
 
                     <div class="roadmap-item">
 
@@ -2894,60 +2816,35 @@
                                 </div>
 
                                 <div>
-
                                     <span class="roadmap-label">
                                         Medium-Term Goals
                                     </span>
-
-                                    <h3>
-                                        1–3 Years After Graduation
-                                    </h3>
-
+                                    <h3>1–3 Years After Graduation</h3>
                                 </div>
 
                             </div>
 
                             <ul class="roadmap-goals">
-
                                 <li>
                                     <i class="fa-solid fa-circle-check"></i>
-                                    <span>
-                                        Gain industry experience
-                                        in cybersecurity.
-                                    </span>
+                                    <span>Gain industry experience in cybersecurity.</span>
                                 </li>
-
                                 <li>
                                     <i class="fa-solid fa-circle-check"></i>
-                                    <span>
-                                        Pursue relevant professional
-                                        certifications.
-                                    </span>
+                                    <span>Pursue relevant professional certifications.</span>
                                 </li>
-
                                 <li>
                                     <i class="fa-solid fa-circle-check"></i>
-                                    <span>
-                                        Develop practical threat analysis
-                                        and incident response skills.
-                                    </span>
+                                    <span>Develop practical threat analysis and incident response skills.</span>
                                 </li>
-
                                 <li>
                                     <i class="fa-solid fa-circle-check"></i>
-                                    <span>
-                                        Secure a position as a
-                                        Cybersecurity Analyst.
-                                    </span>
+                                    <span>Secure a position as a Cybersecurity Analyst.</span>
                                 </li>
-
                             </ul>
 
                         </article>
-
                     </div>
-
-                    <!-- LONG-TERM GOALS -->
 
                     <div class="roadmap-item">
 
@@ -2962,54 +2859,33 @@
                                 </div>
 
                                 <div>
-
                                     <span class="roadmap-label">
                                         Long-Term Goals
                                     </span>
-
-                                    <h3>
-                                        3–5 Years After Graduation
-                                    </h3>
-
+                                    <h3>3–5 Years After Graduation</h3>
                                 </div>
 
                             </div>
 
                             <ul class="roadmap-goals">
-
                                 <li>
                                     <i class="fa-solid fa-circle-check"></i>
-                                    <span>
-                                        Advance towards a senior
-                                        cybersecurity role.
-                                    </span>
+                                    <span>Advance towards a senior cybersecurity role.</span>
                                 </li>
-
                                 <li>
                                     <i class="fa-solid fa-circle-check"></i>
-                                    <span>
-                                        Develop expertise in advanced
-                                        cybersecurity practices.
-                                    </span>
+                                    <span>Develop expertise in advanced cybersecurity practices.</span>
                                 </li>
-
                                 <li>
                                     <i class="fa-solid fa-circle-check"></i>
-                                    <span>
-                                        Continuously adapt to emerging
-                                        technologies and threats.
-                                    </span>
+                                    <span>Continuously adapt to emerging technologies and threats.</span>
                                 </li>
-
                             </ul>
 
                         </article>
-
                     </div>
 
                 </div>
-
-                <!-- ULTIMATE CAREER GOAL -->
 
                 <div class="ultimate-goal">
 
@@ -3032,49 +2908,37 @@
                 </div>
 
             </div>
-
         </section>
 
         <!-- ACHIEVEMENTS AND CERTIFICATIONS -->
 
         <section class="section section-alt" id="achievements">
-
             <div class="container">
 
                 <div class="section-heading">
-
-                    <span class="section-number">
-                        08 / Accomplishments
-                    </span>
-
+                    <span class="section-number">08 / Accomplishments</span>
                     <h2>Achievements &amp; Certifications</h2>
-
                     <p>
                         A collection of my academic achievements,
                         technical certifications and continuous
                         learning experiences.
                     </p>
-
                     <div class="heading-line"></div>
-
                 </div>
 
                 <div class="achievements-grid">
 
-                    <!-- CATEGORY 1: DEAN'S LIST -->
+                    <!-- DEAN'S LIST -->
 
                     <article class="achievement-card">
 
                         <div class="certificate-preview">
-
                             <div class="certificate-placeholder-icon">
                                 <i class="fa-solid fa-award"></i>
                             </div>
-
                             <span class="certificate-preview-label">
                                 Certificate Preview
                             </span>
-
                         </div>
 
                         <div class="achievement-content">
@@ -3091,45 +2955,35 @@
                             </p>
 
                             <div class="certificate-meta">
-
                                 <div>
                                     <i class="fa-solid fa-building-columns"></i>
                                     <span>Institution: To be added</span>
                                 </div>
-
                                 <div>
                                     <i class="fa-regular fa-calendar"></i>
                                     <span>Semester / Year: To be added</span>
                                 </div>
-
                             </div>
 
                             <span class="certificate-button pending">
-
                                 <i class="fa-regular fa-file-image"></i>
-
                                 Certificate Pending
-
                             </span>
 
                         </div>
-
                     </article>
 
-                    <!-- CATEGORY 2: CYBERSECURITY AND IT -->
+                    <!-- CYBERSECURITY AND IT -->
 
                     <article class="achievement-card">
 
                         <div class="certificate-preview">
-
                             <div class="certificate-placeholder-icon">
                                 <i class="fa-solid fa-shield-halved"></i>
                             </div>
-
                             <span class="certificate-preview-label">
                                 Certificate Preview
                             </span>
-
                         </div>
 
                         <div class="achievement-content">
@@ -3143,49 +2997,41 @@
                             <p>
                                 Technical certifications and learning
                                 activities related to cybersecurity,
-                                information technology and computing.
+                                information technology and computing,
+                                including Cisco Networking Academy
+                                (NetAcad).
                             </p>
 
                             <div class="certificate-meta">
-
                                 <div>
                                     <i class="fa-solid fa-building-columns"></i>
                                     <span>Issuing Organisation: To be added</span>
                                 </div>
-
                                 <div>
                                     <i class="fa-regular fa-calendar"></i>
                                     <span>Year: To be added</span>
                                 </div>
-
                             </div>
 
                             <span class="certificate-button pending">
-
                                 <i class="fa-regular fa-file-image"></i>
-
                                 Certificate Pending
-
                             </span>
 
                         </div>
-
                     </article>
 
-                    <!-- CATEGORY 3: SEMINARS AND WORKSHOPS -->
+                    <!-- SEMINARS AND WORKSHOPS -->
 
                     <article class="achievement-card">
 
                         <div class="certificate-preview">
-
                             <div class="certificate-placeholder-icon">
                                 <i class="fa-solid fa-chalkboard-user"></i>
                             </div>
-
                             <span class="certificate-preview-label">
                                 Certificate Preview
                             </span>
-
                         </div>
 
                         <div class="achievement-content">
@@ -3203,45 +3049,35 @@
                             </p>
 
                             <div class="certificate-meta">
-
                                 <div>
                                     <i class="fa-solid fa-building-columns"></i>
                                     <span>Organiser: To be added</span>
                                 </div>
-
                                 <div>
                                     <i class="fa-regular fa-calendar"></i>
                                     <span>Year: To be added</span>
                                 </div>
-
                             </div>
 
                             <span class="certificate-button pending">
-
                                 <i class="fa-regular fa-file-image"></i>
-
                                 Certificate Pending
-
                             </span>
 
                         </div>
-
                     </article>
 
-                    <!-- CATEGORY 4: OTHER ACHIEVEMENTS -->
+                    <!-- OTHER ACHIEVEMENTS -->
 
                     <article class="achievement-card">
 
                         <div class="certificate-preview">
-
                             <div class="certificate-placeholder-icon">
                                 <i class="fa-solid fa-trophy"></i>
                             </div>
-
                             <span class="certificate-preview-label">
                                 Achievement Preview
                             </span>
-
                         </div>
 
                         <div class="achievement-content">
@@ -3259,52 +3095,40 @@
                             </p>
 
                             <div class="certificate-meta">
-
                                 <div>
                                     <i class="fa-solid fa-building-columns"></i>
                                     <span>Institution: To be added</span>
                                 </div>
-
                                 <div>
                                     <i class="fa-regular fa-calendar"></i>
                                     <span>Year: To be added</span>
                                 </div>
-
                             </div>
 
                             <span class="certificate-button pending">
-
                                 <i class="fa-regular fa-file-image"></i>
-
                                 Evidence Pending
-
                             </span>
 
                         </div>
-
                     </article>
 
                 </div>
 
                 <div class="achievement-note">
-
                     <i class="fa-solid fa-folder-open"></i>
-
                     <p>
                         Supporting certificates and academic
                         evidence will be added to this collection.
                     </p>
-
                 </div>
 
             </div>
-
         </section>
 
-        <!-- PERSONAL REFLECTION -->
+        <!-- PERSONAL REFLECTION - NEW SECTION -->
 
         <section class="section" id="reflection">
-
             <div class="container">
 
                 <div class="section-heading">
@@ -3324,28 +3148,115 @@
 
                 </div>
 
-                <div class="content-placeholder">
+                <div class="reflection-grid">
 
-                    <h3>
+                    <!-- REFLECTION 1 -->
 
-                        <i class="fa-solid fa-pen-nib"></i>
+                    <article class="reflection-card">
 
-                        Learning Reflection
+                        <div class="reflection-icon">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
 
-                    </h3>
+                        <div class="reflection-content">
 
-                    <p>Content to be added.</p>
+                            <span class="reflection-label">
+                                01 / Learning Experience
+                            </span>
+
+                            <h3>My Learning Journey</h3>
+
+                            <p>
+                                Throughout my studies in Computer Science,
+                                I have developed a deeper understanding
+                                of cybersecurity, programming and system
+                                development.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <!-- REFLECTION 2 -->
+
+                    <article class="reflection-card">
+
+                        <div class="reflection-icon">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+
+                        <div class="reflection-content">
+
+                            <span class="reflection-label">
+                                02 / Self-Improvement
+                            </span>
+
+                            <h3>Challenges &amp; Improvements</h3>
+
+                            <p>
+                                Although I am more confident in
+                                cybersecurity, I recognise the need
+                                to strengthen my networking knowledge
+                                and practical skills.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <!-- REFLECTION 3 -->
+
+                    <article class="reflection-card">
+
+                        <div class="reflection-icon">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+
+                        <div class="reflection-content">
+
+                            <span class="reflection-label">
+                                03 / Future Direction
+                            </span>
+
+                            <h3>Moving Forward</h3>
+
+                            <p>
+                                I aim to continuously improve my
+                                technical abilities, gain industry
+                                experience and pursue relevant
+                                certifications to achieve my
+                                career aspiration.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <!-- PERSONAL MOTIVATION -->
+
+                <div class="reflection-quote">
+
+                    <i class="fa-solid fa-quote-left"></i>
+
+                    <blockquote>
+                        Every challenge is an opportunity
+                        to learn, improve and grow.
+                    </blockquote>
+
+                    <div class="reflection-quote-line"></div>
+
+                    <span>My Personal Motivation</span>
 
                 </div>
 
             </div>
-
         </section>
 
-        <!-- REFERENCES -->
+        <!-- SUPPORTING EVIDENCE AND REFERENCES -->
 
         <section class="section section-alt" id="references">
-
             <div class="container">
 
                 <div class="section-heading">
@@ -3368,11 +3279,8 @@
                 <div class="content-placeholder">
 
                     <h3>
-
                         <i class="fa-solid fa-book-open"></i>
-
                         References
-
                     </h3>
 
                     <p>Content to be added.</p>
@@ -3380,7 +3288,6 @@
                 </div>
 
             </div>
-
         </section>
 
     </main>
@@ -3388,7 +3295,6 @@
     <!-- FOOTER -->
 
     <footer>
-
         <div class="container">
 
             <div class="footer-grid">
@@ -3422,26 +3328,21 @@
             </div>
 
             <div class="footer-bottom">
-
                 <p>
                     &copy; 2026 Wan Nur Nadira Syamimi.
                     All rights reserved.
                 </p>
-
             </div>
 
         </div>
-
     </footer>
 
-    <!-- BACK TO TOP BUTTON -->
+    <!-- BACK TO TOP -->
 
     <button class="back-to-top"
             id="backToTop"
             aria-label="Back to top">
-
         <i class="fa-solid fa-arrow-up"></i>
-
     </button>
 
     <!-- JAVASCRIPT -->
@@ -3455,21 +3356,17 @@
         const backToTop = document.getElementById('backToTop');
 
         function closeMenu() {
-
             navMenu.classList.remove('open');
-
-            menuToggle.setAttribute('aria-expanded','false');
-
+            menuToggle.setAttribute('aria-expanded', 'false');
             menuToggle.innerHTML =
                 '<i class="fa-solid fa-bars"></i>';
-
         }
 
         menuToggle.addEventListener('click', function () {
 
             const isOpen = navMenu.classList.toggle('open');
 
-            menuToggle.setAttribute('aria-expanded',isOpen);
+            menuToggle.setAttribute('aria-expanded', isOpen);
 
             menuToggle.innerHTML = isOpen
                 ? '<i class="fa-solid fa-xmark"></i>'
@@ -3478,17 +3375,13 @@
         });
 
         navLinks.forEach(function (link) {
-
-            link.addEventListener('click',closeMenu);
-
+            link.addEventListener('click', closeMenu);
         });
 
-        document.addEventListener('keydown',function (event) {
-
+        document.addEventListener('keydown', function (event) {
             if (event.key === 'Escape') {
                 closeMenu();
             }
-
         });
 
         function updateNavigation() {
@@ -3500,9 +3393,7 @@
                 const sectionTop = section.offsetTop - 150;
 
                 if (window.scrollY >= sectionTop) {
-
                     currentSection = section.getAttribute('id');
-
                 }
 
             });
@@ -3511,9 +3402,7 @@
                 window.scrollY + window.innerHeight >=
                 document.documentElement.scrollHeight - 10
             ) {
-
                 currentSection = 'references';
-
             }
 
             navLinks.forEach(function (link) {
@@ -3521,16 +3410,12 @@
                 const isActive =
                     link.getAttribute('href') === '#' + currentSection;
 
-                link.classList.toggle('active',isActive);
+                link.classList.toggle('active', isActive);
 
                 if (isActive) {
-
-                    link.setAttribute('aria-current','location');
-
+                    link.setAttribute('aria-current', 'location');
                 } else {
-
                     link.removeAttribute('aria-current');
-
                 }
 
             });
@@ -3548,7 +3433,7 @@
             { passive: true }
         );
 
-        window.addEventListener('resize',function () {
+        window.addEventListener('resize', function () {
 
             if (window.innerWidth > 1200) {
                 closeMenu();
@@ -3560,7 +3445,7 @@
 
         updateNavigation();
 
-        backToTop.addEventListener('click',function () {
+        backToTop.addEventListener('click', function () {
 
             const reduceMotion = window.matchMedia(
                 '(prefers-reduced-motion: reduce)'
