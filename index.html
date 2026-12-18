@@ -1,1867 +1,286 @@
 
-<!DOCTYPE html>
-<html lang="en">
+<!-- ABOUT ME -->
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<section class="section" id="about">
 
-    <title>Wan Nur Nadira Syamimi | E-Portfolio</title>
+    <div class="container">
 
-    <meta name="description" content="Academic and career development portfolio of Wan Nur Nadira Syamimi, aspiring Cybersecurity Analyst.">
+        <div class="section-heading">
 
-    <!-- GOOGLE FONTS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <span class="section-number">
+                01 / Introduction
+            </span>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+            <h2>About Me</h2>
 
-    <!-- FONT AWESOME -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+            <p>
+                An introduction to my academic journey,
+                personal interests and career aspirations.
+            </p>
 
-    <style>
-
-        /* =========================
-           COLOUR PALETTE
-        ========================= */
-
-        :root {
-            --primary: #794653;
-            --secondary: #B78491;
-            --blush: #F5E9EC;
-            --background: #FAF9F7;
-            --white: #FFFFFF;
-            --text: #29272B;
-            --muted: #71686C;
-            --border: #E8DFE2;
-            --shadow: 0 8px 30px rgba(74, 42, 53, 0.06);
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-            scroll-padding-top: 100px;
-        }
-
-        body {
-            font-family: 'DM Sans', Arial, sans-serif;
-            background: var(--background);
-            color: var(--text);
-            line-height: 1.8;
-        }
-
-        h1, h2, h3 {
-            line-height: 1.3;
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        button {
-            font: inherit;
-        }
-
-        a:focus-visible,
-        button:focus-visible {
-            outline: 3px solid var(--secondary);
-            outline-offset: 5px;
-        }
-
-        .container {
-            width: min(88%, 1200px);
-            margin: auto;
-        }
-
-        /* =========================
-           NAVIGATION
-        ========================= */
-
-        header {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            background: rgba(255, 255, 255, 0.97);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .navbar {
-            width: 94%;
-            max-width: 1500px;
-            margin: auto;
-            min-height: 80px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 25px;
-        }
-
-        .brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            flex-shrink: 0;
-        }
-
-        .brand-logo {
-            font-family: 'Playfair Display', Georgia, serif;
-            font-size: 32px;
-            font-weight: 700;
-            color: var(--primary);
-        }
-
-        .brand-text {
-            font-size: 11px;
-            font-weight: 600;
-            line-height: 1.5;
-            letter-spacing: 1px;
-        }
-
-        .brand-text span {
-            display: block;
-            color: var(--muted);
-            font-size: 10px;
-            font-weight: 400;
-        }
-
-        nav {
-            display: flex;
-            align-items: center;
-            justify-content: flex-end;
-            flex-wrap: wrap;
-            gap: 17px;
-        }
-
-        nav a {
-            font-size: 12px;
-            font-weight: 500;
-            position: relative;
-            transition: color 0.25s;
-        }
-
-        nav a:hover,
-        nav a.active {
-            color: var(--primary);
-        }
-
-        nav a.active::after {
-            content: '';
-            position: absolute;
-            bottom: -6px;
-            left: 0;
-            width: 100%;
-            height: 2px;
-            background: var(--primary);
-        }
-
-        .menu-toggle {
-            display: none;
-            background: transparent;
-            border: none;
-            font-size: 24px;
-            color: var(--primary);
-            cursor: pointer;
-        }
-
-        /* =========================
-           HERO SECTION
-        ========================= */
-
-        .hero {
-            min-height: 78vh;
-            display: flex;
-            align-items: center;
-            padding: 85px 0;
-        }
-
-        .hero-grid {
-            display: grid;
-            grid-template-columns: 1.4fr 1fr;
-            align-items: center;
-            gap: 80px;
-        }
-
-        .eyebrow {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 2.5px;
-            color: var(--primary);
-            text-transform: uppercase;
-            margin-bottom: 24px;
-        }
-
-        .eyebrow::before {
-            content: '';
-            width: 35px;
-            height: 2px;
-            background: var(--secondary);
-        }
-
-        .hero h1 {
-            font-family: 'Playfair Display', Georgia, serif;
-            font-size: clamp(40px, 5vw, 70px);
-            font-weight: 500;
-            line-height: 1.15;
-            letter-spacing: -1.5px;
-            margin-bottom: 22px;
-        }
-
-        .hero h1 span {
-            display: block;
-            color: var(--primary);
-        }
-
-        .hero h2 {
-            font-size: 21px;
-            font-weight: 500;
-            color: var(--primary);
-            margin-bottom: 20px;
-        }
-
-        .hero-description {
-            max-width: 620px;
-            font-size: 15px;
-            color: var(--muted);
-            margin-bottom: 16px;
-        }
-
-        .hero-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 14px;
-            margin-top: 30px;
-        }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-            padding: 13px 25px;
-            border-radius: 5px;
-            font-size: 13px;
-            font-weight: 600;
-            transition: 0.25s;
-        }
-
-        .btn-primary {
-            background: var(--primary);
-            color: white;
-            border: 1px solid var(--primary);
-        }
-
-        .btn-primary:hover {
-            background: #603541;
-        }
-
-        .btn-outline {
-            border: 1px solid var(--primary);
-            color: var(--primary);
-        }
-
-        .btn-outline:hover {
-            background: var(--blush);
-        }
-
-        /* =========================
-           ANIMATED PROFILE PHOTO
-        ========================= */
-
-        .profile-panel {
-            background: var(--blush);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            min-height: 430px;
-            padding: 40px 20px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .profile-ring {
-            position: relative;
-            width: 280px;
-            max-width: 100%;
-            aspect-ratio: 1;
-            flex-shrink: 0;
-            border: 1px solid var(--secondary);
-            border-radius: 50%;
-            padding: 12px;
-            margin-bottom: 28px;
-            box-shadow: 0 10px 35px rgba(121, 70, 83, 0.12);
-        }
-
-        /* PROFILE IMAGE */
-
-        .profile-photo {
-            display: block;
-            width: 100%;
-            height: 100%;
-            aspect-ratio: 1;
-            object-fit: cover;
-            object-position: center 30%;
-            border-radius: 50%;
-            border: 3px solid white;
-        }
-
-        /* ROTATING OUTER RING */
-
-        .profile-ring::before {
-            content: '';
-            position: absolute;
-            inset: -5px;
-            border: 2px solid transparent;
-            border-top-color: var(--primary);
-            border-bottom-color: var(--secondary);
-            border-radius: 50%;
-            animation: rotateProfile 8s linear infinite;
-            pointer-events: none;
-        }
-
-        /* ROTATION ANIMATION */
-
-        @keyframes rotateProfile {
-            from {
-                transform: rotate(0deg);
-            }
-
-            to {
-                transform: rotate(360deg);
-            }
-        }
-
-        .profile-caption {
-            font-size: 11px;
-            letter-spacing: 3px;
-            font-weight: 600;
-            color: var(--primary);
-            text-align: center;
-        }
-
-        .profile-course {
-            margin-top: 12px;
-            font-size: 12px;
-            color: var(--muted);
-            text-align: center;
-        }
-
-        /* =========================
-           INFORMATION STRIP
-        ========================= */
-
-        .info-strip {
-            background: white;
-            border-top: 1px solid var(--border);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .info-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            padding: 32px 0;
-        }
-
-        .info-item {
-            text-align: center;
-            padding: 12px 20px;
-            border-right: 1px solid var(--border);
-        }
-
-        .info-item:last-child {
-            border-right: none;
-        }
-
-        .info-item i {
-            font-size: 22px;
-            color: var(--primary);
-            margin-bottom: 12px;
-        }
-
-        .info-item small {
-            display: block;
-            font-size: 10px;
-            letter-spacing: 1.5px;
-            font-weight: 600;
-            color: var(--primary);
-            text-transform: uppercase;
-        }
-
-        .info-item h3 {
-            font-size: 16px;
-            font-weight: 500;
-            margin-top: 8px;
-        }
-
-        /* =========================
-           GENERAL SECTIONS
-        ========================= */
-
-        .section {
-            padding: 85px 0;
-        }
-
-        .section-alt {
-            background: #F7F0F2;
-        }
-
-        .section-heading {
-            margin-bottom: 40px;
-        }
-
-        .section-number {
-            display: block;
-            color: var(--primary);
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 10px;
-        }
-
-        .section-heading h2 {
-            font-family: 'Playfair Display', Georgia, serif;
-            font-size: clamp(30px, 4vw, 42px);
-            font-weight: 500;
-            margin-bottom: 12px;
-        }
-
-        .section-heading p {
-            color: var(--muted);
-            font-size: 14px;
-        }
-
-        .heading-line {
-            width: 45px;
-            height: 3px;
-            background: var(--secondary);
-            margin-top: 18px;
-        }
-
-        .card {
-            background: white;
-            border: 1px solid var(--border);
-            border-radius: 9px;
-            padding: 32px;
-            box-shadow: var(--shadow);
-            transition: transform 0.25s, border-color 0.25s;
-        }
-
-        .card:hover {
-            transform: translateY(-3px);
-            border-color: var(--secondary);
-        }
-
-        .card h3 {
-            font-size: 19px;
-            font-weight: 600;
-            margin-bottom: 12px;
-        }
-
-        .card p {
-            color: var(--muted);
-            font-size: 15px;
-        }
-
-        .card p + p {
-            margin-top: 14px;
-        }
-
-        .icon-box {
-            width: 48px;
-            height: 48px;
-            background: var(--blush);
-            color: var(--primary);
-            border-radius: 8px;
-            display: grid;
-            place-items: center;
-            font-size: 20px;
-            margin-bottom: 20px;
-        }
-
-        /* =========================
-           ABOUT ME
-        ========================= */
-
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1.5fr 1fr;
-            gap: 25px;
-        }
-
-        .personal-details {
-            background: var(--primary);
-            color: white;
-            border-radius: 9px;
-            padding: 32px;
-        }
-
-        .personal-details h3 {
-            font-family: 'Playfair Display', Georgia, serif;
-            font-size: 25px;
-            font-weight: 500;
-            margin-bottom: 20px;
-        }
-
-        .detail-row {
-            padding: 13px 0;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.18);
-        }
-
-        .detail-row:last-child {
-            border-bottom: none;
-        }
-
-        .detail-row small {
-            display: block;
-            font-size: 10px;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            color: #F1DCE3;
-            margin-bottom: 4px;
-        }
-
-        .detail-row p {
-            font-size: 14px;
-        }
-
-        /* =========================
-           EDUCATION TIMELINE
-        ========================= */
-
-        .timeline {
-            position: relative;
-            padding-left: 35px;
-        }
-
-        .timeline::before {
-            content: '';
-            position: absolute;
-            left: 8px;
-            top: 35px;
-            bottom: 35px;
-            width: 2px;
-            background: var(--secondary);
-        }
-
-        .timeline-item {
-            position: relative;
-            margin-bottom: 25px;
-        }
-
-        .timeline-item:last-child {
-            margin-bottom: 0;
-        }
-
-        .timeline-dot {
-            position: absolute;
-            top: 32px;
-            left: -34px;
-            width: 16px;
-            height: 16px;
-            background: var(--primary);
-            border: 3px solid white;
-            border-radius: 50%;
-            box-shadow: 0 0 0 2px var(--secondary);
-        }
-
-        .education-label {
-            display: inline-block;
-            color: var(--primary);
-            background: var(--blush);
-            padding: 5px 12px;
-            font-size: 11px;
-            font-weight: 600;
-            border-radius: 4px;
-            margin-bottom: 15px;
-        }
-
-        /* =========================
-           TECHNICAL SKILLS
-        ========================= */
-
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-        }
-
-        .skill-card h3 {
-            font-size: 16px;
-            margin-bottom: 0;
-        }
-
-        /* =========================
-           CONTENT PLACEHOLDERS
-        ========================= */
-
-        .content-placeholder {
-            background: white;
-            border: 1px solid var(--border);
-            border-left: 4px solid var(--secondary);
-            border-radius: 6px;
-            padding: 30px;
-        }
-
-        .content-placeholder h3 {
-            font-size: 17px;
-            margin-bottom: 8px;
-        }
-
-        .content-placeholder p {
-            color: var(--muted);
-            font-size: 14px;
-        }
-
-        .content-placeholder i {
-            color: var(--primary);
-            margin-right: 8px;
-        }
-
-        /* =========================
-           FOOTER
-        ========================= */
-
-        footer {
-            background: #33292D;
-            color: white;
-            padding: 45px 0 25px;
-        }
-
-        .footer-grid {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 25px;
-            padding-bottom: 30px;
-        }
-
-        .footer-name {
-            font-family: 'Playfair Display', Georgia, serif;
-            font-size: 24px;
-            font-weight: 500;
-            margin-bottom: 10px;
-        }
-
-        footer p {
-            font-size: 13px;
-            color: #DDCDD3;
-        }
-
-        .footer-course {
-            text-align: right;
-        }
-
-        .footer-bottom {
-            border-top: 1px solid rgba(255, 255, 255, 0.15);
-            padding-top: 22px;
-            text-align: center;
-        }
-
-        /* =========================
-           BACK TO TOP BUTTON
-        ========================= */
-
-        .back-to-top {
-            position: fixed;
-            right: 22px;
-            bottom: 22px;
-            width: 44px;
-            height: 44px;
-            background: var(--primary);
-            color: white;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-            display: none;
-            place-items: center;
-            z-index: 900;
-            box-shadow: var(--shadow);
-        }
-
-        .back-to-top.show {
-            display: grid;
-        }
-
-        /* =========================
-           RESPONSIVE DESIGN
-        ========================= */
-
-        @media (max-width: 1200px) {
-
-            .menu-toggle {
-                display: block;
-            }
-
-            nav {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: white;
-                padding: 25px 6%;
-                border-bottom: 1px solid var(--border);
-                max-height: 75vh;
-                overflow-y: auto;
-            }
-
-            nav.open {
-                display: flex;
-                flex-direction: column;
-                align-items: flex-start;
-            }
-
-            nav a {
-                font-size: 14px;
-                padding: 5px 0;
-            }
-        }
-
-        @media (max-width: 800px) {
-
-            .hero {
-                padding: 60px 0;
-            }
-
-            .hero-grid {
-                grid-template-columns: 1fr;
-                gap: 40px;
-            }
-
-            .profile-panel {
-                min-height: 340px;
-            }
-
-            .profile-ring {
-                width: 230px;
-            }
-
-            .about-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .skills-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .section {
-                padding: 60px 0;
-            }
-
-            .footer-grid {
-                flex-direction: column;
-                align-items: flex-start;
-            }
-
-            .footer-course {
-                text-align: left;
-            }
-        }
-
-        @media (max-width: 500px) {
-
-            .container {
-                width: 90%;
-            }
-
-            .hero h1 {
-                font-size: 42px;
-            }
-
-            .hero h2 {
-                font-size: 18px;
-            }
-
-            .info-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .info-item {
-                border-right: none;
-                border-bottom: 1px solid var(--border);
-                padding: 22px 10px;
-            }
-
-            .info-item:last-child {
-                border-bottom: none;
-            }
-
-            .skills-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .card,
-            .personal-details {
-                padding: 24px;
-            }
-
-            .hero-buttons .btn {
-                width: 100%;
-            }
-        }
-
-        /* =========================
-           ACCESSIBILITY
-        ========================= */
-
-        @media (prefers-reduced-motion: reduce) {
-
-            html {
-                scroll-behavior: auto;
-            }
-
-            * {
-                transition: none !important;
-            }
-
-            .profile-ring::before {
-                animation: none;
-            }
-        }
-
-    </style>
-
-</head>
-
-<body>
-
-    <!-- NAVIGATION -->
-
-    <header>
-
-        <div class="navbar">
-
-            <a href="#home" class="brand">
-
-                <div class="brand-logo">NS.</div>
-
-                <div class="brand-text">
-                    E-PORTFOLIO
-                    <span>CSA30203</span>
-                </div>
-
-            </a>
-
-            <button class="menu-toggle"
-                id="menuToggle"
-                aria-label="Toggle navigation"
-                aria-expanded="false"
-                aria-controls="navMenu">
-
-                <i class="fa-solid fa-bars"></i>
-
-            </button>
-
-            <nav id="navMenu" aria-label="Main navigation">
-
-                <a href="#home" class="active">Home</a>
-                <a href="#about">About</a>
-                <a href="#education">Education</a>
-                <a href="#career">Career Exploration</a>
-                <a href="#selected-career">Selected Career</a>
-                <a href="#future">Future Prospects</a>
-                <a href="#skills">Skills &amp; Gaps</a>
-                <a href="#development">Development Plan</a>
-                <a href="#achievements">Achievements</a>
-                <a href="#reflection">Reflection</a>
-                <a href="#references">References</a>
-
-            </nav>
+            <div class="heading-line"></div>
 
         </div>
 
-    </header>
+        <div class="about-grid">
 
+            <!-- MY INTRODUCTION -->
 
-    <main>
+            <article class="card">
 
-        <!-- HOME SECTION -->
-
-        <section class="hero" id="home">
-
-            <div class="container hero-grid">
-
-                <div class="hero-content">
-
-                    <div class="eyebrow">
-                        Personal Academic E-Portfolio
-                    </div>
-
-                    <h1>
-                        Wan Nur
-                        <span>Nadira Syamimi</span>
-                    </h1>
-
-                    <h2>Aspiring Cybersecurity Analyst</h2>
-
-                    <p class="hero-description">
-                        Computer Science Student specialising in
-                        Computer Network Security at Universiti
-                        Sultan Zainal Abidin (UniSZA).
-                    </p>
-
-                    <p class="hero-description">
-                        I am a Computer Science student with a strong
-                        interest in cybersecurity, network protection
-                        and secure computing systems.
-                    </p>
-
-                    <p class="hero-description">
-                        This e-Portfolio presents my academic background,
-                        career exploration, technical competencies,
-                        achievements and personal career development
-                        plan towards becoming a Cybersecurity Analyst.
-                    </p>
-
-                    <div class="hero-buttons">
-
-                        <a href="#about" class="btn btn-primary">
-
-                            Explore Portfolio
-
-                            <i class="fa-solid fa-arrow-right"></i>
-
-                        </a>
-
-                        <a href="#selected-career" class="btn btn-outline">
-
-                            Career Aspiration
-
-                        </a>
-
-                    </div>
-
+                <div class="icon-box">
+                    <i class="fa-regular fa-user"></i>
                 </div>
 
+                <h3>My Introduction</h3>
 
-                <!-- ANIMATED PROFILE PHOTO -->
+                <p>
+                    My name is Wan Nur Nadira Syamimi.
+                    I am 22 years old and originally from
+                    Kelantan, Malaysia. I am currently a
+                    second-year, third-semester Computer
+                    Science student specialising in Computer
+                    Network Security at Universiti Sultan
+                    Zainal Abidin (UniSZA).
+                </p>
 
-                <div class="profile-panel">
+                <p>
+                    I have a strong interest in network security
+                    and system development. I enjoy exploring
+                    how computer networks operate, how digital
+                    systems are protected against security
+                    threats, and how software applications
+                    can be developed to address real-world
+                    problems.
+                </p>
 
-                    <div class="profile-ring">
+                <p>
+                    My interest in both areas motivates me to
+                    understand not only how systems are developed
+                    but also how they can be designed to be
+                    secure, reliable and efficient.
+                </p>
 
-                        <img
-                            src="passport%20nadira.jpg"
-                            alt="Wan Nur Nadira Syamimi"
-                            class="profile-photo">
+                <p>
+                    I am eager to enhance my technical knowledge,
+                    programming abilities, analytical thinking
+                    and problem-solving skills through continuous
+                    learning and practical experience.
+                </p>
 
-                    </div>
+                <p>
+                    My career aspiration is to become a
+                    Cybersecurity Analyst with a strong
+                    foundation in system development. I hope
+                    to contribute to protecting digital assets
+                    and developing secure computing environments.
+                </p>
 
-                    <div class="profile-caption">
-                        Learn · Secure · Grow
-                    </div>
+                <p>
+                    Through this e-Portfolio for CSA30203 -
+                    Special Topics in Computer Network Security,
+                    I aim to showcase my academic background,
+                    technical competencies, achievements,
+                    career exploration and personal development
+                    towards achieving my professional goals.
+                </p>
 
-                    <p class="profile-course">
-                        Computer Network Security
+            </article>
+
+            <!-- PERSONAL PROFILE -->
+
+            <div class="personal-details">
+
+                <h3>Personal Profile</h3>
+
+                <div class="detail-row">
+                    <small>
+                        <i class="fa-regular fa-user"></i>
+                        Full Name
+                    </small>
+                    <p>Wan Nur Nadira Syamimi</p>
+                </div>
+
+                <div class="detail-row">
+                    <small>
+                        <i class="fa-solid fa-cake-candles"></i>
+                        Age
+                    </small>
+                    <p>22 years old</p>
+                </div>
+
+                <div class="detail-row">
+                    <small>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Hometown
+                    </small>
+                    <p>Kelantan, Malaysia</p>
+                </div>
+
+                <div class="detail-row">
+                    <small>
+                        <i class="fa-solid fa-building-columns"></i>
+                        University
+                    </small>
+                    <p>
+                        Universiti Sultan Zainal Abidin (UniSZA)
                     </p>
-
                 </div>
 
-            </div>
-
-        </section>
-
-
-        <!-- INFORMATION STRIP -->
-
-        <div class="info-strip">
-
-            <div class="container info-grid">
-
-                <div class="info-item">
-
-                    <i class="fa-solid fa-graduation-cap"></i>
-
-                    <small>Academic Programme</small>
-
-                    <h3>Computer Science</h3>
-
+                <div class="detail-row">
+                    <small>
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        Field of Study
+                    </small>
+                    <p>Computer Science</p>
                 </div>
 
-                <div class="info-item">
-
-                    <i class="fa-solid fa-network-wired"></i>
-
-                    <small>Specialisation</small>
-
-                    <h3>Computer Network Security</h3>
-
+                <div class="detail-row">
+                    <small>
+                        <i class="fa-solid fa-network-wired"></i>
+                        Specialisation
+                    </small>
+                    <p>Computer Network Security</p>
                 </div>
 
-                <div class="info-item">
+                <div class="detail-row">
+                    <small>
+                        <i class="fa-solid fa-book-open"></i>
+                        Academic Level
+                    </small>
+                    <p>Year 2 / Semester 3</p>
+                </div>
 
-                    <i class="fa-solid fa-shield-halved"></i>
+                <div class="detail-row">
+                    <small>
+                        <i class="fa-solid fa-heart"></i>
+                        Areas of Interest
+                    </small>
+                    <p>
+                        Network Security &amp; System Development
+                    </p>
+                </div>
 
-                    <small>Career Aspiration</small>
-
-                    <h3>Cybersecurity Analyst</h3>
-
+                <div class="detail-row">
+                    <small>
+                        <i class="fa-solid fa-bullseye"></i>
+                        Career Aspiration
+                    </small>
+                    <p>Cybersecurity Analyst</p>
                 </div>
 
             </div>
 
         </div>
 
+        <!-- MY AREAS OF INTEREST -->
 
-        <!-- ABOUT ME -->
+        <div style="margin-top: 45px;">
 
-        <section class="section" id="about">
+            <div class="section-heading">
 
-            <div class="container">
+                <span class="section-number">
+                    What Inspires Me
+                </span>
 
-                <div class="section-heading">
+                <h2 style="font-size: 30px;">
+                    My Areas of Interest
+                </h2>
 
-                    <span class="section-number">
-                        01 / Introduction
-                    </span>
+                <p>
+                    Exploring the connection between
+                    technology, development and security.
+                </p>
 
-                    <h2>About Me</h2>
-
-                    <p>
-                        An introduction to my academic journey
-                        and career interests.
-                    </p>
-
-                    <div class="heading-line"></div>
-
-                </div>
-
-                <div class="about-grid">
-
-                    <article class="card">
-
-                        <div class="icon-box">
-                            <i class="fa-regular fa-user"></i>
-                        </div>
-
-                        <h3>My Introduction</h3>
-
-                        <p>
-                            Welcome to my e-Portfolio for CSA30203 -
-                            Special Topics in Computer Network Security.
-                            This portfolio showcases my academic background,
-                            technical achievements, career interests and
-                            personal development towards becoming a
-                            Cybersecurity Analyst.
-                        </p>
-
-                        <p>
-                            My academic interests include computer networking,
-                            cybersecurity, network protection and secure
-                            computing systems.
-                        </p>
-
-                    </article>
-
-                    <div class="personal-details">
-
-                        <h3>Personal Profile</h3>
-
-                        <div class="detail-row">
-
-                            <small>Full Name</small>
-
-                            <p>Wan Nur Nadira Syamimi</p>
-
-                        </div>
-
-                        <div class="detail-row">
-
-                            <small>University</small>
-
-                            <p>
-                                Universiti Sultan Zainal Abidin (UniSZA)
-                            </p>
-
-                        </div>
-
-                        <div class="detail-row">
-
-                            <small>Field of Study</small>
-
-                            <p>Computer Science</p>
-
-                        </div>
-
-                        <div class="detail-row">
-
-                            <small>Specialisation</small>
-
-                            <p>Computer Network Security</p>
-
-                        </div>
-
-                        <div class="detail-row">
-
-                            <small>Career Goal</small>
-
-                            <p>Cybersecurity Analyst</p>
-
-                        </div>
-
-                    </div>
-
-                </div>
+                <div class="heading-line"></div>
 
             </div>
 
-        </section>
-
-
-        <!-- ACADEMIC BACKGROUND -->
-
-        <section class="section section-alt" id="education">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="section-number">
-                        02 / Education
-                    </span>
-
-                    <h2>Academic Background</h2>
-
-                    <p>
-                        My educational journey in Computer Science.
-                    </p>
-
-                    <div class="heading-line"></div>
-
-                </div>
-
-                <div class="timeline">
-
-                    <div class="timeline-item">
-
-                        <div class="timeline-dot"></div>
-
-                        <article class="card">
-
-                            <span class="education-label">
-                                Current Studies
-                            </span>
-
-                            <h3>
-                                Bachelor's Degree in Computer Science
-                            </h3>
-
-                            <p>
-                                Specialisation: Computer Network Security
-                            </p>
-
-                            <p>
-
-                                <i class="fa-solid fa-building-columns"></i>
-
-                                Universiti Sultan Zainal Abidin (UniSZA)
-
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                    <div class="timeline-item">
-
-                        <div class="timeline-dot"></div>
-
-                        <article class="card">
-
-                            <span class="education-label">
-                                Previous Qualification
-                            </span>
-
-                            <h3>Diploma in Computer Science</h3>
-
-                            <p>
-                                My previous academic qualification
-                                in Computer Science.
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- CAREER EXPLORATION -->
-
-        <section class="section" id="career">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="section-number">
-                        03 / Career Research
-                    </span>
-
-                    <h2>Career Exploration</h2>
-
-                    <p>
-                        Exploring career opportunities in
-                        computer network security.
-                    </p>
-
-                    <div class="heading-line"></div>
-
-                </div>
-
-                <!-- Add career exploration content here -->
-
-                <div class="content-placeholder">
-
-                    <h3>
-
-                        <i class="fa-solid fa-briefcase"></i>
-
-                        Career Research
-
-                    </h3>
-
-                    <p>Content to be added.</p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- SELECTED CAREER -->
-
-        <section class="section section-alt" id="selected-career">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="section-number">
-                        04 / Career Direction
-                    </span>
-
-                    <h2>Selected Career</h2>
-
-                    <p>
-                        My chosen career pathway in the
-                        cybersecurity industry.
-                    </p>
-
-                    <div class="heading-line"></div>
-
-                </div>
+            <div class="about-grid"
+                 style="grid-template-columns:
+                 repeat(auto-fit, minmax(min(100%, 300px), 1fr));">
+
+                <!-- NETWORK SECURITY -->
 
                 <article class="card">
 
                     <div class="icon-box">
-
                         <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+
+                    <h3>Network Security</h3>
+
+                    <p>
+                        I am interested in understanding how
+                        computer networks can be protected
+                        against cyber threats, vulnerabilities
+                        and unauthorised access.
+                    </p>
+
+                    <div style="display: flex;
+                                flex-wrap: wrap;
+                                gap: 8px;
+                                margin-top: 20px;">
+
+                        <span class="education-label">
+                            Cybersecurity
+                        </span>
+
+                        <span class="education-label">
+                            Network Protection
+                        </span>
+
+                        <span class="education-label">
+                            Secure Communication
+                        </span>
 
                     </div>
 
-                    <h3>Cybersecurity Analyst</h3>
+                </article>
+
+                <!-- SYSTEM DEVELOPMENT -->
+
+                <article class="card">
+
+                    <div class="icon-box">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+
+                    <h3>System Development</h3>
 
                     <p>
-                        My selected career is Cybersecurity Analyst.
+                        I enjoy exploring how functional,
+                        secure and user-friendly systems
+                        can be designed and developed
+                        to solve real-world problems.
                     </p>
 
-                    <!-- Add career description, responsibilities
-                         and required qualifications here -->
+                    <div style="display: flex;
+                                flex-wrap: wrap;
+                                gap: 8px;
+                                margin-top: 20px;">
+
+                        <span class="education-label">
+                            Programming
+                        </span>
+
+                        <span class="education-label">
+                            Web Development
+                        </span>
+
+                        <span class="education-label">
+                            System Design
+                        </span>
+
+                    </div>
 
                 </article>
 
             </div>
 
-        </section>
-
-
-        <!-- FUTURE PROSPECTS -->
-
-        <section class="section" id="future">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="section-number">
-                        05 / Industry Outlook
-                    </span>
-
-                    <h2>Future Prospects</h2>
-
-                    <p>
-                        Exploring future opportunities and
-                        developments in cybersecurity.
-                    </p>
-
-                    <div class="heading-line"></div>
-
-                </div>
-
-                <!-- Add future prospects content here -->
-
-                <div class="content-placeholder">
-
-                    <h3>
-
-                        <i class="fa-solid fa-chart-line"></i>
-
-                        Career and Industry Outlook
-
-                    </h3>
-
-                    <p>Content to be added.</p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- TECHNICAL SKILLS -->
-
-        <section class="section section-alt" id="skills">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="section-number">
-                        06 / Competencies
-                    </span>
-
-                    <h2>Skills &amp; Gaps</h2>
-
-                    <p>
-                        My technical interests, skills and
-                        areas for further development.
-                    </p>
-
-                    <div class="heading-line"></div>
-
-                </div>
-
-                <div class="skills-grid">
-
-                    <article class="card skill-card">
-
-                        <div class="icon-box">
-
-                            <i class="fa-solid fa-network-wired"></i>
-
-                        </div>
-
-                        <h3>Computer Networking</h3>
-
-                    </article>
-
-                    <article class="card skill-card">
-
-                        <div class="icon-box">
-
-                            <i class="fa-solid fa-shield-halved"></i>
-
-                        </div>
-
-                        <h3>Cybersecurity</h3>
-
-                    </article>
-
-                    <article class="card skill-card">
-
-                        <div class="icon-box">
-
-                            <i class="fa-solid fa-code"></i>
-
-                        </div>
-
-                        <h3>Programming</h3>
-
-                    </article>
-
-                    <article class="card skill-card">
-
-                        <div class="icon-box">
-
-                            <i class="fa-solid fa-database"></i>
-
-                        </div>
-
-                        <h3>Database Management</h3>
-
-                    </article>
-
-                    <article class="card skill-card">
-
-                        <div class="icon-box">
-
-                            <i class="fa-solid fa-lock"></i>
-
-                        </div>
-
-                        <h3>Network Security</h3>
-
-                    </article>
-
-                    <article class="card skill-card">
-
-                        <div class="icon-box">
-
-                            <i class="fa-solid fa-lightbulb"></i>
-
-                        </div>
-
-                        <h3>Problem Solving</h3>
-
-                    </article>
-
-                </div>
-
-                <div class="content-placeholder"
-                    style="margin-top: 25px;">
-
-                    <h3>Skills Gap Analysis</h3>
-
-                    <p>Content to be added.</p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- DEVELOPMENT PLAN -->
-
-        <section class="section" id="development">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="section-number">
-                        07 / Professional Growth
-                    </span>
-
-                    <h2>Personal Career Development Plan</h2>
-
-                    <p>
-                        My roadmap towards achieving my
-                        professional career goals.
-                    </p>
-
-                    <div class="heading-line"></div>
-
-                </div>
-
-                <!-- Add career development roadmap here -->
-
-                <div class="content-placeholder">
-
-                    <h3>
-
-                        <i class="fa-solid fa-route"></i>
-
-                        Career Roadmap
-
-                    </h3>
-
-                    <p>Content to be added.</p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ACHIEVEMENTS -->
-
-        <section class="section section-alt" id="achievements">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="section-number">
-                        08 / Accomplishments
-                    </span>
-
-                    <h2>Achievements &amp; Certifications</h2>
-
-                    <p>
-                        Academic achievements, certifications
-                        and supporting evidence.
-                    </p>
-
-                    <div class="heading-line"></div>
-
-                </div>
-
-                <!-- Add certificates and achievement images here -->
-
-                <div class="content-placeholder">
-
-                    <h3>
-
-                        <i class="fa-solid fa-award"></i>
-
-                        Achievements and Certifications
-
-                    </h3>
-
-                    <p>Content to be added.</p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- PERSONAL REFLECTION -->
-
-        <section class="section" id="reflection">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="section-number">
-                        09 / Personal Insights
-                    </span>
-
-                    <h2>Personal Reflection</h2>
-
-                    <p>
-                        Reflecting on my learning journey
-                        and professional development.
-                    </p>
-
-                    <div class="heading-line"></div>
-
-                </div>
-
-                <!-- Add personal reflection here -->
-
-                <div class="content-placeholder">
-
-                    <h3>
-
-                        <i class="fa-solid fa-pen-nib"></i>
-
-                        Learning Reflection
-
-                    </h3>
-
-                    <p>Content to be added.</p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- REFERENCES -->
-
-        <section class="section section-alt" id="references">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="section-number">
-                        10 / Academic Sources
-                    </span>
-
-                    <h2>Supporting Evidence &amp; References</h2>
-
-                    <p>
-                        Academic resources and references
-                        supporting this portfolio.
-                    </p>
-
-                    <div class="heading-line"></div>
-
-                </div>
-
-                <!-- Add academic references here -->
-
-                <div class="content-placeholder">
-
-                    <h3>
-
-                        <i class="fa-solid fa-book-open"></i>
-
-                        References
-
-                    </h3>
-
-                    <p>Content to be added.</p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-
-    <footer>
-
-        <div class="container">
-
-            <div class="footer-grid">
-
-                <div>
-
-                    <h2 class="footer-name">
-                        Wan Nur Nadira Syamimi
-                    </h2>
-
-                    <p>Aspiring Cybersecurity Analyst</p>
-
-                    <p>
-                        Universiti Sultan Zainal Abidin (UniSZA)
-                    </p>
-
-                </div>
-
-                <div class="footer-course">
-
-                    <p>CSA30203</p>
-
-                    <p>
-                        Special Topics in Computer Network Security
-                    </p>
-
-                    <p>Individual Academic E-Portfolio</p>
-
-                </div>
-
-            </div>
-
-            <div class="footer-bottom">
-
-                <p>
-                    &copy; 2026 Wan Nur Nadira Syamimi.
-                    All rights reserved.
-                </p>
-
-            </div>
-
         </div>
 
-    </footer>
+    </div>
 
+</section>
 
-    <!-- BACK TO TOP BUTTON -->
-
-    <button class="back-to-top"
-        id="backToTop"
-        aria-label="Back to top">
-
-        <i class="fa-solid fa-arrow-up"></i>
-
-    </button>
-
-
-    <!-- JAVASCRIPT -->
-
-    <script>
-
-        const menuToggle =
-            document.getElementById('menuToggle');
-
-        const navMenu =
-            document.getElementById('navMenu');
-
-        const navLinks =
-            document.querySelectorAll('#navMenu a');
-
-        const sections =
-            document.querySelectorAll('main section[id]');
-
-        const backToTop =
-            document.getElementById('backToTop');
-
-
-        /* CLOSE MOBILE MENU */
-
-        function closeMenu() {
-
-            navMenu.classList.remove('open');
-
-            menuToggle.setAttribute(
-                'aria-expanded',
-                'false'
-            );
-
-            menuToggle.innerHTML =
-                '<i class="fa-solid fa-bars"></i>';
-
-        }
-
-
-        /* MOBILE NAVIGATION */
-
-        menuToggle.addEventListener('click', function () {
-
-            const isOpen =
-                navMenu.classList.toggle('open');
-
-            menuToggle.setAttribute(
-                'aria-expanded',
-                isOpen
-            );
-
-            menuToggle.innerHTML = isOpen
-
-                ? '<i class="fa-solid fa-xmark"></i>'
-
-                : '<i class="fa-solid fa-bars"></i>';
-
-        });
-
-
-        navLinks.forEach(function (link) {
-
-            link.addEventListener('click', closeMenu);
-
-        });
-
-
-        document.addEventListener('keydown', function (event) {
-
-            if (event.key === 'Escape') {
-
-                closeMenu();
-
-            }
-
-        });
-
-
-        /* ACTIVE NAVIGATION */
-
-        function updateNavigation() {
-
-            let currentSection = 'home';
-
-            sections.forEach(function (section) {
-
-                const sectionTop =
-                    section.offsetTop - 150;
-
-                if (window.scrollY >= sectionTop) {
-
-                    currentSection =
-                        section.getAttribute('id');
-
-                }
-
-            });
-
-
-            if (
-                window.scrollY + window.innerHeight >=
-                document.documentElement.scrollHeight - 10
-            ) {
-
-                currentSection = 'references';
-
-            }
-
-
-            navLinks.forEach(function (link) {
-
-                const isActive =
-                    link.getAttribute('href') ===
-                    '#' + currentSection;
-
-                link.classList.toggle(
-                    'active',
-                    isActive
-                );
-
-                if (isActive) {
-
-                    link.setAttribute(
-                        'aria-current',
-                        'location'
-                    );
-
-                } else {
-
-                    link.removeAttribute('aria-current');
-
-                }
-
-            });
-
-
-            backToTop.classList.toggle(
-                'show',
-                window.scrollY > 400
-            );
-
-        }
-
-
-        window.addEventListener(
-            'scroll',
-            updateNavigation,
-            { passive: true }
-        );
-
-
-        updateNavigation();
-
-
-        /* BACK TO TOP */
-
-        backToTop.addEventListener('click', function () {
-
-            const reduceMotion = window.matchMedia(
-                '(prefers-reduced-motion: reduce)'
-            ).matches;
-
-            window.scrollTo({
-
-                top: 0,
-
-                behavior: reduceMotion
-                    ? 'auto'
-                    : 'smooth'
-
-            });
-
-        });
-
-    </script>
-
-</body>
-
-</html>
