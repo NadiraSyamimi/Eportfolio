@@ -1,10 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Wan Nur Nadira Syamimi | E-Portfolio</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,7 +23,7 @@
             --text: #29272B;
             --muted: #71686C;
             --border: #E8DFE2;
-            --shadow: 0 8px 30px rgba(74, 42, 53, 0.06);
+            --shadow: 0 8px 30px rgba(74,42,53,0.06);
         }
 
         * {
@@ -76,7 +74,7 @@
             position: sticky;
             top: 0;
             z-index: 1000;
-            background: rgba(255, 255, 255, 0.97);
+            background: rgba(255,255,255,0.97);
             backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--border);
         }
@@ -196,7 +194,7 @@
 
         .hero h1 {
             font-family: 'Playfair Display', Georgia, serif;
-            font-size: clamp(40px, 5vw, 70px);
+            font-size: clamp(40px,5vw,70px);
             font-weight: 500;
             line-height: 1.15;
             letter-spacing: -1.5px;
@@ -284,7 +282,7 @@
             border-radius: 50%;
             padding: 12px;
             margin-bottom: 28px;
-            box-shadow: 0 10px 35px rgba(121, 70, 83, 0.12);
+            box-shadow: 0 10px 35px rgba(121,70,83,0.12);
         }
 
         .profile-photo {
@@ -311,13 +309,8 @@
         }
 
         @keyframes rotateProfile {
-            from {
-                transform: rotate(0deg);
-            }
-
-            to {
-                transform: rotate(360deg);
-            }
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
         }
 
         .profile-caption {
@@ -345,7 +338,7 @@
 
         .info-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(3,1fr);
             padding: 32px 0;
         }
 
@@ -406,7 +399,7 @@
 
         .section-heading h2 {
             font-family: 'Playfair Display', Georgia, serif;
-            font-size: clamp(30px, 4vw, 42px);
+            font-size: clamp(30px,4vw,42px);
             font-weight: 500;
             margin-bottom: 12px;
         }
@@ -494,7 +487,7 @@
 
         .detail-row {
             padding: 13px 0;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+            border-bottom: 1px solid rgba(255,255,255,0.18);
         }
 
         .detail-row:last-child {
@@ -535,7 +528,7 @@
 
         .interests-grid {
             display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
+            grid-template-columns: repeat(2,minmax(0,1fr));
             gap: 25px;
         }
 
@@ -679,18 +672,18 @@
         .cgpa-card {
             margin-top: 35px;
             padding: 40px 25px;
-            background: linear-gradient(135deg, #794653, #A66E7D);
+            background: linear-gradient(135deg,#794653,#A66E7D);
             color: white;
             border-radius: 10px;
             text-align: center;
-            box-shadow: 0 10px 30px rgba(121, 70, 83, 0.15);
+            box-shadow: 0 10px 30px rgba(121,70,83,0.15);
         }
 
         .cgpa-icon {
             width: 65px;
             height: 65px;
             border-radius: 50%;
-            background: rgba(255, 255, 255, 0.15);
+            background: rgba(255,255,255,0.15);
             display: grid;
             place-items: center;
             font-size: 28px;
@@ -728,7 +721,7 @@
 
         .career-grid {
             display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
+            grid-template-columns: repeat(3,minmax(0,1fr));
             gap: 25px;
         }
 
@@ -744,7 +737,7 @@
 
         .career-card:hover {
             transform: translateY(-6px);
-            box-shadow: 0 15px 35px rgba(121, 70, 83, 0.12);
+            box-shadow: 0 15px 35px rgba(121,70,83,0.12);
             border-color: var(--secondary);
         }
 
@@ -787,24 +780,24 @@
             line-height: 1.8;
         }
 
-        /* NEW SELECTED CAREER */
+        /* SELECTED CAREER */
 
         .selected-career-card {
             position: relative;
             overflow: hidden;
-            background: linear-gradient(135deg, #794653, #A66E7D);
+            background: linear-gradient(135deg,#794653,#A66E7D);
             color: white;
             text-align: center;
             padding: 50px 25px;
             border-radius: 10px;
             margin-bottom: 25px;
-            box-shadow: 0 10px 30px rgba(121, 70, 83, 0.15);
+            box-shadow: 0 10px 30px rgba(121,70,83,0.15);
         }
 
         .selected-career-icon {
             width: 85px;
             height: 85px;
-            background: rgba(255, 255, 255, 0.15);
+            background: rgba(255,255,255,0.15);
             border-radius: 50%;
             display: grid;
             place-items: center;
@@ -823,7 +816,7 @@
 
         .selected-career-card h3 {
             font-family: 'Playfair Display', Georgia, serif;
-            font-size: clamp(28px, 4vw, 40px);
+            font-size: clamp(28px,4vw,40px);
             font-weight: 500;
             margin-bottom: 15px;
             color: white;
@@ -844,11 +837,65 @@
             color: var(--primary);
         }
 
+        /* NEW FUTURE PROSPECTS */
+
+        .future-grid {
+            display: grid;
+            grid-template-columns: repeat(3,minmax(0,1fr));
+            gap: 25px;
+        }
+
+        .future-card {
+            position: relative;
+            overflow: hidden;
+            padding: 32px;
+            border-top: 3px solid var(--secondary);
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease,
+                        border-color 0.3s ease;
+        }
+
+        .future-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 35px rgba(121,70,83,0.12);
+            border-color: var(--secondary);
+        }
+
+        .future-icon {
+            width: 58px;
+            height: 58px;
+            display: grid;
+            place-items: center;
+            background: var(--blush);
+            color: var(--primary);
+            border-radius: 10px;
+            font-size: 24px;
+            margin-bottom: 24px;
+            transition: 0.3s ease;
+        }
+
+        .future-card:hover .future-icon {
+            background: var(--primary);
+            color: white;
+        }
+
+        .future-card h3 {
+            color: var(--primary);
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .future-card p {
+            font-size: 14px;
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
         /* TECHNICAL SKILLS */
 
         .skills-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(3,1fr);
             gap: 20px;
         }
 
@@ -915,7 +962,7 @@
         }
 
         .footer-bottom {
-            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            border-top: 1px solid rgba(255,255,255,0.15);
             padding-top: 22px;
             text-align: center;
         }
@@ -1001,8 +1048,9 @@
             }
 
             .career-grid,
+            .future-grid,
             .skills-grid {
-                grid-template-columns: repeat(2, 1fr);
+                grid-template-columns: repeat(2,1fr);
             }
 
             .section {
@@ -1048,6 +1096,7 @@
             }
 
             .career-grid,
+            .future-grid,
             .skills-grid {
                 grid-template-columns: 1fr;
             }
@@ -1094,7 +1143,6 @@
         }
 
     </style>
-
 </head>
 
 <body>
@@ -1102,18 +1150,15 @@
     <!-- NAVIGATION -->
 
     <header>
-
         <div class="navbar">
 
             <a href="#home" class="brand">
-
                 <div class="brand-logo">NS.</div>
 
                 <div class="brand-text">
                     E-PORTFOLIO
                     <span>CSA30203</span>
                 </div>
-
             </a>
 
             <button class="menu-toggle"
@@ -1121,13 +1166,10 @@
                     aria-label="Toggle navigation"
                     aria-expanded="false"
                     aria-controls="navMenu">
-
                 <i class="fa-solid fa-bars"></i>
-
             </button>
 
             <nav id="navMenu" aria-label="Main navigation">
-
                 <a href="#home" class="active">Home</a>
                 <a href="#about">About</a>
                 <a href="#education">Education</a>
@@ -1139,11 +1181,9 @@
                 <a href="#achievements">Achievements</a>
                 <a href="#reflection">Reflection</a>
                 <a href="#references">References</a>
-
             </nav>
 
         </div>
-
     </header>
 
     <main>
@@ -1151,7 +1191,6 @@
         <!-- HOME SECTION -->
 
         <section class="hero" id="home">
-
             <div class="container hero-grid">
 
                 <div class="hero-content">
@@ -1204,11 +1243,9 @@
                 <div class="profile-panel">
 
                     <div class="profile-ring">
-
                         <img src="passport%20nadira.jpg"
                              alt="Wan Nur Nadira Syamimi"
                              class="profile-photo">
-
                     </div>
 
                     <div class="profile-caption">
@@ -1222,13 +1259,11 @@
                 </div>
 
             </div>
-
         </section>
 
         <!-- INFORMATION STRIP -->
 
         <div class="info-strip">
-
             <div class="container info-grid">
 
                 <div class="info-item">
@@ -1250,17 +1285,14 @@
                 </div>
 
             </div>
-
         </div>
 
         <!-- ABOUT ME -->
 
         <section class="section" id="about">
-
             <div class="container">
 
                 <div class="section-heading">
-
                     <span class="section-number">
                         01 / Introduction
                     </span>
@@ -1273,7 +1305,6 @@
                     </p>
 
                     <div class="heading-line"></div>
-
                 </div>
 
                 <div class="about-grid">
@@ -1374,9 +1405,7 @@
                                 <i class="fa-solid fa-building-columns"></i>
                                 University
                             </small>
-                            <p>
-                                Universiti Sultan Zainal Abidin (UniSZA)
-                            </p>
+                            <p>Universiti Sultan Zainal Abidin (UniSZA)</p>
                         </div>
 
                         <div class="detail-row">
@@ -1408,9 +1437,7 @@
                                 <i class="fa-solid fa-heart"></i>
                                 Areas of Interest
                             </small>
-                            <p>
-                                Network Security &amp; System Development
-                            </p>
+                            <p>Network Security &amp; System Development</p>
                         </div>
 
                         <div class="detail-row">
@@ -1430,7 +1457,6 @@
                 <div class="interests-section">
 
                     <div class="section-heading">
-
                         <span class="section-number">
                             What Inspires Me
                         </span>
@@ -1443,7 +1469,6 @@
                         </p>
 
                         <div class="heading-line"></div>
-
                     </div>
 
                     <div class="interests-grid">
@@ -1510,17 +1535,14 @@
                 </div>
 
             </div>
-
         </section>
 
         <!-- ACADEMIC BACKGROUND -->
 
         <section class="section section-alt" id="education">
-
             <div class="container">
 
                 <div class="section-heading">
-
                     <span class="section-number">
                         02 / Education
                     </span>
@@ -1533,7 +1555,6 @@
                     </p>
 
                     <div class="heading-line"></div>
-
                 </div>
 
                 <div class="timeline">
@@ -1564,10 +1585,7 @@
 
                                 <div>
                                     <i class="fa-solid fa-building-columns"></i>
-                                    <span>
-                                        Universiti Sultan Zainal Abidin
-                                        (UniSZA)
-                                    </span>
+                                    <span>Universiti Sultan Zainal Abidin (UniSZA)</span>
                                 </div>
 
                                 <div>
@@ -1608,23 +1626,10 @@
                             </div>
 
                             <div class="interest-tags">
-
-                                <span class="interest-tag">
-                                    Network Security
-                                </span>
-
-                                <span class="interest-tag">
-                                    Cybersecurity
-                                </span>
-
-                                <span class="interest-tag">
-                                    Computer Networking
-                                </span>
-
-                                <span class="interest-tag">
-                                    System Development
-                                </span>
-
+                                <span class="interest-tag">Network Security</span>
+                                <span class="interest-tag">Cybersecurity</span>
+                                <span class="interest-tag">Computer Networking</span>
+                                <span class="interest-tag">System Development</span>
                             </div>
 
                         </article>
@@ -1653,10 +1658,7 @@
 
                                 <div>
                                     <i class="fa-solid fa-building-columns"></i>
-                                    <span>
-                                        Universiti Sultan Zainal Abidin
-                                        (UniSZA)
-                                    </span>
+                                    <span>Universiti Sultan Zainal Abidin (UniSZA)</span>
                                 </div>
 
                                 <div>
@@ -1695,7 +1697,7 @@
 
                 </div>
 
-                <!-- ACADEMIC PERFORMANCE -->
+                <!-- CGPA -->
 
                 <div class="cgpa-card">
 
@@ -1718,17 +1720,14 @@
                 </div>
 
             </div>
-
         </section>
 
         <!-- CAREER EXPLORATION -->
 
         <section class="section" id="career">
-
             <div class="container">
 
                 <div class="section-heading">
-
                     <span class="section-number">
                         03 / Career Research
                     </span>
@@ -1741,12 +1740,9 @@
                     </p>
 
                     <div class="heading-line"></div>
-
                 </div>
 
                 <div class="career-grid">
-
-                    <!-- CAREER 01 -->
 
                     <article class="card career-card">
 
@@ -1770,8 +1766,6 @@
 
                     </article>
 
-                    <!-- CAREER 02 -->
-
                     <article class="card career-card">
 
                         <div class="career-card-header">
@@ -1793,8 +1787,6 @@
                         </p>
 
                     </article>
-
-                    <!-- CAREER 03 -->
 
                     <article class="card career-card">
 
@@ -1821,13 +1813,11 @@
                 </div>
 
             </div>
-
         </section>
 
-        <!-- UPDATED SELECTED CAREER -->
+        <!-- SELECTED CAREER -->
 
         <section class="section section-alt" id="selected-career">
-
             <div class="container">
 
                 <div class="section-heading">
@@ -1847,20 +1837,14 @@
 
                 </div>
 
-                <!-- MAIN CAREER CARD -->
-
                 <article class="card selected-career-card">
 
                     <div class="selected-career-icon">
-
                         <i class="fa-solid fa-shield-halved"></i>
-
                     </div>
 
                     <div class="selected-career-label">
-
                         MY CAREER ASPIRATION
-
                     </div>
 
                     <h3>Cybersecurity Analyst</h3>
@@ -1872,14 +1856,10 @@
 
                 </article>
 
-                <!-- REASON FOR CHOOSING THIS CAREER -->
-
                 <article class="card career-reason">
 
                     <div class="icon-box">
-
                         <i class="fa-regular fa-heart"></i>
-
                     </div>
 
                     <h3>Why I Chose This Career</h3>
@@ -1895,13 +1875,11 @@
                 </article>
 
             </div>
-
         </section>
 
-        <!-- FUTURE PROSPECTS -->
+        <!-- UPDATED FUTURE PROSPECTS -->
 
         <section class="section" id="future">
-
             <div class="container">
 
                 <div class="section-heading">
@@ -1913,33 +1891,78 @@
                     <h2>Future Prospects</h2>
 
                     <p>
-                        Exploring future opportunities and
-                        developments in cybersecurity.
+                        Exploring future opportunities in the
+                        cybersecurity industry.
                     </p>
 
                     <div class="heading-line"></div>
 
                 </div>
 
-                <div class="content-placeholder">
+                <div class="future-grid">
 
-                    <h3>
-                        <i class="fa-solid fa-chart-line"></i>
-                        Career and Industry Outlook
-                    </h3>
+                    <!-- GROWING DEMAND -->
 
-                    <p>Content to be added.</p>
+                    <article class="card future-card">
+
+                        <div class="future-icon">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+
+                        <h3>Growing Demand</h3>
+
+                        <p>
+                            Increasing demand for cybersecurity
+                            professionals as digital threats
+                            continue to evolve.
+                        </p>
+
+                    </article>
+
+                    <!-- CAREER OPPORTUNITIES -->
+
+                    <article class="card future-card">
+
+                        <div class="future-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+
+                        <h3>Career Opportunities</h3>
+
+                        <p>
+                            Career opportunities across banking,
+                            government, technology and other
+                            industries.
+                        </p>
+
+                    </article>
+
+                    <!-- CAREER ADVANCEMENT -->
+
+                    <article class="card future-card">
+
+                        <div class="future-icon">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+
+                        <h3>Career Advancement</h3>
+
+                        <p>
+                            Opportunities to progress into senior
+                            cybersecurity and security management
+                            roles.
+                        </p>
+
+                    </article>
 
                 </div>
 
             </div>
-
         </section>
 
         <!-- SKILLS AND GAPS -->
 
         <section class="section section-alt" id="skills">
-
             <div class="container">
 
                 <div class="section-heading">
@@ -1962,69 +1985,51 @@
                 <div class="skills-grid">
 
                     <article class="card skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-network-wired"></i>
                         </div>
-
                         <h3>Computer Networking</h3>
-
                     </article>
 
                     <article class="card skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-shield-halved"></i>
                         </div>
-
                         <h3>Cybersecurity</h3>
-
                     </article>
 
                     <article class="card skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-code"></i>
                         </div>
-
                         <h3>Programming</h3>
-
                     </article>
 
                     <article class="card skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-database"></i>
                         </div>
-
                         <h3>Database Management</h3>
-
                     </article>
 
                     <article class="card skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-lock"></i>
                         </div>
-
                         <h3>Network Security</h3>
-
                     </article>
 
                     <article class="card skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-lightbulb"></i>
                         </div>
-
                         <h3>Problem Solving</h3>
-
                     </article>
 
                 </div>
 
                 <div class="content-placeholder"
-                     style="margin-top: 25px;">
+                     style="margin-top:25px;">
 
                     <h3>Skills Gap Analysis</h3>
 
@@ -2033,13 +2038,11 @@
                 </div>
 
             </div>
-
         </section>
 
         <!-- DEVELOPMENT PLAN -->
 
         <section class="section" id="development">
-
             <div class="container">
 
                 <div class="section-heading">
@@ -2071,13 +2074,11 @@
                 </div>
 
             </div>
-
         </section>
 
         <!-- ACHIEVEMENTS -->
 
         <section class="section section-alt" id="achievements">
-
             <div class="container">
 
                 <div class="section-heading">
@@ -2109,13 +2110,11 @@
                 </div>
 
             </div>
-
         </section>
 
         <!-- PERSONAL REFLECTION -->
 
         <section class="section" id="reflection">
-
             <div class="container">
 
                 <div class="section-heading">
@@ -2147,13 +2146,11 @@
                 </div>
 
             </div>
-
         </section>
 
         <!-- REFERENCES -->
 
         <section class="section section-alt" id="references">
-
             <div class="container">
 
                 <div class="section-heading">
@@ -2185,7 +2182,6 @@
                 </div>
 
             </div>
-
         </section>
 
     </main>
@@ -2193,7 +2189,6 @@
     <!-- FOOTER -->
 
     <footer>
-
         <div class="container">
 
             <div class="footer-grid">
@@ -2236,7 +2231,6 @@
             </div>
 
         </div>
-
     </footer>
 
     <!-- BACK TO TOP BUTTON -->
@@ -2253,29 +2247,17 @@
 
     <script>
 
-        const menuToggle =
-            document.getElementById('menuToggle');
-
-        const navMenu =
-            document.getElementById('navMenu');
-
-        const navLinks =
-            document.querySelectorAll('#navMenu a');
-
-        const sections =
-            document.querySelectorAll('main section[id]');
-
-        const backToTop =
-            document.getElementById('backToTop');
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('#navMenu a');
+        const sections = document.querySelectorAll('main section[id]');
+        const backToTop = document.getElementById('backToTop');
 
         function closeMenu() {
 
             navMenu.classList.remove('open');
 
-            menuToggle.setAttribute(
-                'aria-expanded',
-                'false'
-            );
+            menuToggle.setAttribute('aria-expanded','false');
 
             menuToggle.innerHTML =
                 '<i class="fa-solid fa-bars"></i>';
@@ -2284,13 +2266,9 @@
 
         menuToggle.addEventListener('click', function () {
 
-            const isOpen =
-                navMenu.classList.toggle('open');
+            const isOpen = navMenu.classList.toggle('open');
 
-            menuToggle.setAttribute(
-                'aria-expanded',
-                isOpen
-            );
+            menuToggle.setAttribute('aria-expanded',isOpen);
 
             menuToggle.innerHTML = isOpen
                 ? '<i class="fa-solid fa-xmark"></i>'
@@ -2300,11 +2278,11 @@
 
         navLinks.forEach(function (link) {
 
-            link.addEventListener('click', closeMenu);
+            link.addEventListener('click',closeMenu);
 
         });
 
-        document.addEventListener('keydown', function (event) {
+        document.addEventListener('keydown',function (event) {
 
             if (event.key === 'Escape') {
                 closeMenu();
@@ -2318,13 +2296,11 @@
 
             sections.forEach(function (section) {
 
-                const sectionTop =
-                    section.offsetTop - 150;
+                const sectionTop = section.offsetTop - 150;
 
                 if (window.scrollY >= sectionTop) {
 
-                    currentSection =
-                        section.getAttribute('id');
+                    currentSection = section.getAttribute('id');
 
                 }
 
@@ -2342,20 +2318,13 @@
             navLinks.forEach(function (link) {
 
                 const isActive =
-                    link.getAttribute('href') ===
-                    '#' + currentSection;
+                    link.getAttribute('href') === '#' + currentSection;
 
-                link.classList.toggle(
-                    'active',
-                    isActive
-                );
+                link.classList.toggle('active',isActive);
 
                 if (isActive) {
 
-                    link.setAttribute(
-                        'aria-current',
-                        'location'
-                    );
+                    link.setAttribute('aria-current','location');
 
                 } else {
 
@@ -2378,7 +2347,7 @@
             { passive: true }
         );
 
-        window.addEventListener('resize', function () {
+        window.addEventListener('resize',function () {
 
             if (window.innerWidth > 1200) {
                 closeMenu();
@@ -2390,20 +2359,15 @@
 
         updateNavigation();
 
-        backToTop.addEventListener('click', function () {
+        backToTop.addEventListener('click',function () {
 
             const reduceMotion = window.matchMedia(
                 '(prefers-reduced-motion: reduce)'
             ).matches;
 
             window.scrollTo({
-
                 top: 0,
-
-                behavior: reduceMotion
-                    ? 'auto'
-                    : 'smooth'
-
+                behavior: reduceMotion ? 'auto' : 'smooth'
             });
 
         });
@@ -2411,5 +2375,4 @@
     </script>
 
 </body>
-
 </html>
