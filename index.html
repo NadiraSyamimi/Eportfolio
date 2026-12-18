@@ -1,31 +1,20 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Wan Nur Nadira Syamimi | E-Portfolio</title>
 
-    <meta name="description" content="Academic and career development portfolio of Wan Nur Nadira Syamimi, aspiring Cybersecurity Analyst.">
-
-    <!-- GOOGLE FONTS -->
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- FONT AWESOME -->
-
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <style>
 
-        /* =========================
-           COLOUR PALETTE
-        ========================= */
+        /* COLOUR PALETTE */
 
         :root {
             --primary: #794653;
@@ -81,9 +70,7 @@
             margin: auto;
         }
 
-        /* =========================
-           NAVIGATION
-        ========================= */
+        /* NAVIGATION */
 
         header {
             position: sticky;
@@ -172,9 +159,7 @@
             cursor: pointer;
         }
 
-        /* =========================
-           HERO SECTION
-        ========================= */
+        /* HOME SECTION */
 
         .hero {
             min-height: 78vh;
@@ -275,9 +260,7 @@
             background: var(--blush);
         }
 
-        /* =========================
-           ANIMATED PROFILE PHOTO
-        ========================= */
+        /* ANIMATED PROFILE PHOTO */
 
         .profile-panel {
             background: var(--blush);
@@ -331,7 +314,6 @@
             from {
                 transform: rotate(0deg);
             }
-
             to {
                 transform: rotate(360deg);
             }
@@ -352,9 +334,7 @@
             text-align: center;
         }
 
-        /* =========================
-           INFORMATION STRIP
-        ========================= */
+        /* INFORMATION STRIP */
 
         .info-strip {
             background: white;
@@ -399,9 +379,7 @@
             margin-top: 8px;
         }
 
-        /* =========================
-           GENERAL SECTIONS
-        ========================= */
+        /* GENERAL SECTIONS */
 
         .section {
             padding: 85px 0;
@@ -485,9 +463,7 @@
             margin-bottom: 20px;
         }
 
-        /* =========================
-           ABOUT ME
-        ========================= */
+        /* ABOUT ME */
 
         .about-grid {
             display: grid;
@@ -546,9 +522,7 @@
             overflow-wrap: anywhere;
         }
 
-        /* =========================
-           AREAS OF INTEREST
-        ========================= */
+        /* AREAS OF INTEREST */
 
         .interests-section {
             margin-top: 50px;
@@ -615,9 +589,7 @@
             font-style: italic;
         }
 
-        /* =========================
-           EDUCATION TIMELINE
-        ========================= */
+        /* ACADEMIC BACKGROUND */
 
         .timeline {
             position: relative;
@@ -666,9 +638,92 @@
             margin-bottom: 15px;
         }
 
-        /* =========================
-           TECHNICAL SKILLS
-        ========================= */
+        .education-card {
+            border-left: 4px solid var(--secondary);
+        }
+
+        .education-card h3 {
+            font-size: 22px;
+            margin-bottom: 18px;
+        }
+
+        .education-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .education-meta div {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .education-meta i {
+            width: 20px;
+            color: var(--primary);
+            text-align: center;
+        }
+
+        .education-description {
+            padding-top: 18px;
+            border-top: 1px solid var(--border);
+        }
+
+        /* CGPA CARD */
+
+        .cgpa-card {
+            margin-top: 35px;
+            padding: 40px 25px;
+            background: linear-gradient(135deg, #794653, #A66E7D);
+            color: white;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(121, 70, 83, 0.15);
+        }
+
+        .cgpa-icon {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.15);
+            display: grid;
+            place-items: center;
+            font-size: 28px;
+            margin: 0 auto 18px;
+        }
+
+        .cgpa-label {
+            color: #F5E9EC;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .cgpa-value {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 60px;
+            line-height: 1.3;
+            font-weight: 600;
+            margin: 12px 0;
+        }
+
+        .cgpa-value span {
+            font-size: 24px;
+            font-weight: 400;
+            color: #F1DCE3;
+        }
+
+        .cgpa-description {
+            font-size: 14px;
+            color: #F5E9EC;
+        }
+
+        /* TECHNICAL SKILLS */
 
         .skills-grid {
             display: grid;
@@ -681,9 +736,7 @@
             margin-bottom: 0;
         }
 
-        /* =========================
-           CONTENT PLACEHOLDERS
-        ========================= */
+        /* CONTENT PLACEHOLDERS */
 
         .content-placeholder {
             background: white;
@@ -708,9 +761,7 @@
             margin-right: 8px;
         }
 
-        /* =========================
-           FOOTER
-        ========================= */
+        /* FOOTER */
 
         footer {
             background: #33292D;
@@ -748,9 +799,7 @@
             text-align: center;
         }
 
-        /* =========================
-           BACK TO TOP BUTTON
-        ========================= */
+        /* BACK TO TOP */
 
         .back-to-top {
             position: fixed;
@@ -773,9 +822,7 @@
             display: grid;
         }
 
-        /* =========================
-           RESPONSIVE DESIGN
-        ========================= */
+        /* RESPONSIVE DESIGN */
 
         @media (max-width: 1200px) {
 
@@ -894,11 +941,15 @@
             .personal-quote p {
                 font-size: 17px;
             }
-        }
 
-        /* =========================
-           ACCESSIBILITY
-        ========================= */
+            .education-card h3 {
+                font-size: 18px;
+            }
+
+            .cgpa-value {
+                font-size: 48px;
+            }
+        }
 
         @media (prefers-reduced-motion: reduce) {
 
@@ -1023,8 +1074,6 @@
 
                 </div>
 
-                <!-- ANIMATED PROFILE PHOTO -->
-
                 <div class="profile-panel">
 
                     <div class="profile-ring">
@@ -1056,33 +1105,21 @@
             <div class="container info-grid">
 
                 <div class="info-item">
-
                     <i class="fa-solid fa-graduation-cap"></i>
-
                     <small>Academic Programme</small>
-
                     <h3>Computer Science</h3>
-
                 </div>
 
                 <div class="info-item">
-
                     <i class="fa-solid fa-network-wired"></i>
-
                     <small>Specialisation</small>
-
                     <h3>Computer Network Security</h3>
-
                 </div>
 
                 <div class="info-item">
-
                     <i class="fa-solid fa-shield-halved"></i>
-
                     <small>Career Aspiration</small>
-
                     <h3>Cybersecurity Analyst</h3>
-
                 </div>
 
             </div>
@@ -1113,8 +1150,6 @@
                 </div>
 
                 <div class="about-grid">
-
-                    <!-- MY INTRODUCTION -->
 
                     <article class="card introduction-card">
 
@@ -1184,113 +1219,86 @@
                         <h3>Personal Profile</h3>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-regular fa-user"></i>
                                 Full Name
                             </small>
-
                             <p>Wan Nur Nadira Syamimi</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-cake-candles"></i>
                                 Age
                             </small>
-
                             <p>22 years old</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-location-dot"></i>
                                 Hometown
                             </small>
-
                             <p>Kelantan, Malaysia</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-building-columns"></i>
                                 University
                             </small>
-
                             <p>
                                 Universiti Sultan Zainal Abidin (UniSZA)
                             </p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-graduation-cap"></i>
                                 Field of Study
                             </small>
-
                             <p>Computer Science</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-network-wired"></i>
                                 Specialisation
                             </small>
-
                             <p>Computer Network Security</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-book-open"></i>
                                 Academic Level
                             </small>
-
                             <p>Year 2 / Semester 3</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-heart"></i>
                                 Areas of Interest
                             </small>
-
                             <p>
                                 Network Security &amp; System Development
                             </p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-bullseye"></i>
                                 Career Aspiration
                             </small>
-
                             <p>Cybersecurity Analyst</p>
-
                         </div>
 
                     </div>
 
                 </div>
 
-                <!-- MY AREAS OF INTEREST -->
+                <!-- AREAS OF INTEREST -->
 
                 <div class="interests-section">
 
@@ -1313,8 +1321,6 @@
 
                     <div class="interests-grid">
 
-                        <!-- NETWORK SECURITY -->
-
                         <article class="card interest-card">
 
                             <div class="icon-box">
@@ -1331,24 +1337,12 @@
                             </p>
 
                             <div class="interest-tags">
-
-                                <span class="interest-tag">
-                                    Cybersecurity
-                                </span>
-
-                                <span class="interest-tag">
-                                    Network Protection
-                                </span>
-
-                                <span class="interest-tag">
-                                    Secure Communication
-                                </span>
-
+                                <span class="interest-tag">Cybersecurity</span>
+                                <span class="interest-tag">Network Protection</span>
+                                <span class="interest-tag">Secure Communication</span>
                             </div>
 
                         </article>
-
-                        <!-- SYSTEM DEVELOPMENT -->
 
                         <article class="card interest-card">
 
@@ -1366,26 +1360,14 @@
                             </p>
 
                             <div class="interest-tags">
-
-                                <span class="interest-tag">
-                                    Programming
-                                </span>
-
-                                <span class="interest-tag">
-                                    Web Development
-                                </span>
-
-                                <span class="interest-tag">
-                                    System Design
-                                </span>
-
+                                <span class="interest-tag">Programming</span>
+                                <span class="interest-tag">Web Development</span>
+                                <span class="interest-tag">System Design</span>
                             </div>
 
                         </article>
 
                     </div>
-
-                    <!-- PERSONAL MOTTO -->
 
                     <div class="personal-quote">
 
@@ -1404,7 +1386,7 @@
 
         </section>
 
-        <!-- ACADEMIC BACKGROUND -->
+        <!-- UPDATED ACADEMIC BACKGROUND -->
 
         <section class="section section-alt" id="education">
 
@@ -1419,7 +1401,8 @@
                     <h2>Academic Background</h2>
 
                     <p>
-                        My educational journey in Computer Science.
+                        My educational journey and academic foundation
+                        in computer science and technology.
                     </p>
 
                     <div class="heading-line"></div>
@@ -1428,58 +1411,182 @@
 
                 <div class="timeline">
 
+                    <!-- DEGREE -->
+
                     <div class="timeline-item">
 
                         <div class="timeline-dot"></div>
 
-                        <article class="card">
+                        <article class="card education-card">
+
+                            <div class="icon-box">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
 
                             <span class="education-label">
                                 Current Studies
                             </span>
 
                             <h3>
-                                Bachelor's Degree in Computer Science
+                                Bachelor of Computer Science
+                                (Computer Network Security)
+                                with Honours
                             </h3>
 
-                            <p>
-                                Specialisation: Computer Network Security
-                            </p>
+                            <div class="education-meta">
 
-                            <p>
-                                <i class="fa-solid fa-building-columns"></i>
-                                Universiti Sultan Zainal Abidin (UniSZA)
-                            </p>
+                                <div>
+                                    <i class="fa-solid fa-building-columns"></i>
+                                    <span>
+                                        Universiti Sultan Zainal Abidin
+                                        (UniSZA)
+                                    </span>
+                                </div>
 
-                            <p>
-                                <i class="fa-solid fa-book-open"></i>
-                                Year 2 / Semester 3
-                            </p>
+                                <div>
+                                    <i class="fa-regular fa-calendar"></i>
+                                    <span>Duration: 2.5 years</span>
+                                </div>
+
+                                <div>
+                                    <i class="fa-solid fa-book-open"></i>
+                                    <span>Year 2 / Semester 3</span>
+                                </div>
+
+                                <div>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Status: Currently Pursuing</span>
+                                </div>
+
+                            </div>
+
+                            <div class="education-description">
+
+                                <p>
+                                    I am currently pursuing my undergraduate
+                                    studies in Computer Science, specialising
+                                    in Computer Network Security at Universiti
+                                    Sultan Zainal Abidin (UniSZA).
+                                </p>
+
+                                <p>
+                                    My studies focus on developing knowledge
+                                    in computer networking, cybersecurity,
+                                    network protection and secure computing
+                                    systems. I am also interested in applying
+                                    my technical knowledge to system development
+                                    and practical problem-solving.
+                                </p>
+
+                            </div>
+
+                            <div class="interest-tags">
+
+                                <span class="interest-tag">
+                                    Network Security
+                                </span>
+
+                                <span class="interest-tag">
+                                    Cybersecurity
+                                </span>
+
+                                <span class="interest-tag">
+                                    Computer Networking
+                                </span>
+
+                                <span class="interest-tag">
+                                    System Development
+                                </span>
+
+                            </div>
 
                         </article>
 
                     </div>
+
+                    <!-- DIPLOMA -->
 
                     <div class="timeline-item">
 
                         <div class="timeline-dot"></div>
 
-                        <article class="card">
+                        <article class="card education-card">
+
+                            <div class="icon-box">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
 
                             <span class="education-label">
-                                Previous Qualification
+                                Completed Qualification
                             </span>
 
-                            <h3>Previous Education</h3>
+                            <h3>Diploma</h3>
 
-                            <p>
-                                Academic qualification details
-                                to be added.
-                            </p>
+                            <div class="education-meta">
+
+                                <div>
+                                    <i class="fa-solid fa-building-columns"></i>
+                                    <span>
+                                        Universiti Sultan Zainal Abidin
+                                        (UniSZA)
+                                    </span>
+                                </div>
+
+                                <div>
+                                    <i class="fa-regular fa-calendar"></i>
+                                    <span>Duration: 2.5 years</span>
+                                </div>
+
+                                <div>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Status: Completed</span>
+                                </div>
+
+                            </div>
+
+                            <div class="education-description">
+
+                                <p>
+                                    My diploma studies at Universiti Sultan
+                                    Zainal Abidin provided me with an academic
+                                    foundation for pursuing further education
+                                    in computer science.
+                                </p>
+
+                                <p>
+                                    This educational experience supported my
+                                    personal and academic development and
+                                    motivated me to continue my studies at
+                                    the undergraduate level.
+                                </p>
+
+                            </div>
 
                         </article>
 
                     </div>
+
+                </div>
+
+                <!-- ACADEMIC PERFORMANCE -->
+
+                <div class="cgpa-card">
+
+                    <div class="cgpa-icon">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+
+                    <div class="cgpa-label">
+                        Academic Performance
+                    </div>
+
+                    <div class="cgpa-value">
+                        3.84 <span>/ 4.00</span>
+                    </div>
+
+                    <p class="cgpa-description">
+                        Cumulative Grade Point Average (CGPA)
+                    </p>
 
                 </div>
 
@@ -1551,9 +1658,7 @@
                 <article class="card">
 
                     <div class="icon-box">
-
                         <i class="fa-solid fa-shield-halved"></i>
-
                     </div>
 
                     <h3>Cybersecurity Analyst</h3>
@@ -1561,9 +1666,6 @@
                     <p>
                         My selected career is Cybersecurity Analyst.
                     </p>
-
-                    <!-- Add career description, responsibilities
-                         and required qualifications here -->
 
                 </article>
 
@@ -1609,7 +1711,7 @@
 
         </section>
 
-        <!-- TECHNICAL SKILLS -->
+        <!-- SKILLS AND GAPS -->
 
         <section class="section section-alt" id="skills">
 
@@ -1635,63 +1737,45 @@
                 <div class="skills-grid">
 
                     <article class="card skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-network-wired"></i>
                         </div>
-
                         <h3>Computer Networking</h3>
-
                     </article>
 
                     <article class="card skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-shield-halved"></i>
                         </div>
-
                         <h3>Cybersecurity</h3>
-
                     </article>
 
                     <article class="card skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-code"></i>
                         </div>
-
                         <h3>Programming</h3>
-
                     </article>
 
                     <article class="card skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-database"></i>
                         </div>
-
                         <h3>Database Management</h3>
-
                     </article>
 
                     <article class="card skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-lock"></i>
                         </div>
-
                         <h3>Network Security</h3>
-
                     </article>
 
                     <article class="card skill-card">
-
                         <div class="icon-box">
                             <i class="fa-solid fa-lightbulb"></i>
                         </div>
-
                         <h3>Problem Solving</h3>
-
                     </article>
 
                 </div>
@@ -1941,8 +2025,6 @@
         const backToTop =
             document.getElementById('backToTop');
 
-        /* CLOSE MOBILE MENU */
-
         function closeMenu() {
 
             navMenu.classList.remove('open');
@@ -1957,8 +2039,6 @@
 
         }
 
-        /* MOBILE NAVIGATION */
-
         menuToggle.addEventListener('click', function () {
 
             const isOpen =
@@ -1970,9 +2050,7 @@
             );
 
             menuToggle.innerHTML = isOpen
-
                 ? '<i class="fa-solid fa-xmark"></i>'
-
                 : '<i class="fa-solid fa-bars"></i>';
 
         });
@@ -1986,14 +2064,10 @@
         document.addEventListener('keydown', function (event) {
 
             if (event.key === 'Escape') {
-
                 closeMenu();
-
             }
 
         });
-
-        /* ACTIVE NAVIGATION */
 
         function updateNavigation() {
 
@@ -2072,8 +2146,6 @@
         });
 
         updateNavigation();
-
-        /* BACK TO TOP */
 
         backToTop.addEventListener('click', function () {
 
