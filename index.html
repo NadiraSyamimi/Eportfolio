@@ -260,7 +260,7 @@
             background: var(--blush);
         }
 
-        /* ANIMATED PROFILE PHOTO */
+        /* PROFILE PHOTO */
 
         .profile-panel {
             background: var(--blush);
@@ -1168,6 +1168,222 @@
             line-height: 1.9;
         }
 
+        /* ACHIEVEMENTS AND CERTIFICATIONS */
+
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(2,minmax(0,1fr));
+            gap: 28px;
+        }
+
+        .achievement-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease,
+                        border-color 0.3s ease;
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 35px rgba(121,70,83,0.13);
+            border-color: var(--secondary);
+        }
+
+        .certificate-preview {
+            position: relative;
+            height: 245px;
+            margin: 15px 15px 0;
+            border-radius: 7px;
+            background: linear-gradient(
+                135deg,
+                #F8EEF1,
+                #EEDCE2
+            );
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+        }
+
+        .certificate-preview::before {
+            content: '';
+            position: absolute;
+            inset: 12px;
+            border: 1px solid rgba(121,70,83,0.15);
+            border-radius: 4px;
+            pointer-events: none;
+        }
+
+        .certificate-preview::after {
+            content: '';
+            position: absolute;
+            width: 180px;
+            height: 180px;
+            border: 1px solid rgba(121,70,83,0.09);
+            border-radius: 50%;
+            right: -65px;
+            bottom: -65px;
+            pointer-events: none;
+        }
+
+        .certificate-placeholder-icon {
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: rgba(255,255,255,0.75);
+            color: var(--primary);
+            font-size: 34px;
+            box-shadow: 0 5px 20px rgba(121,70,83,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .achievement-card:hover .certificate-placeholder-icon {
+            transform: scale(1.08);
+        }
+
+        .certificate-preview-label {
+            color: var(--primary);
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .certificate-image {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            padding: 10px;
+            background: #FAF7F8;
+            transition: transform 0.3s ease;
+        }
+
+        .achievement-card:hover .certificate-image {
+            transform: scale(1.03);
+        }
+
+        .achievement-content {
+            padding: 26px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .achievement-category {
+            display: inline-block;
+            align-self: flex-start;
+            background: var(--blush);
+            color: var(--primary);
+            padding: 5px 11px;
+            border-radius: 4px;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        .achievement-content h3 {
+            font-family: 'Playfair Display', Georgia, serif;
+            color: var(--primary);
+            font-size: 23px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .achievement-content p {
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .certificate-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            border-top: 1px solid var(--border);
+            padding-top: 16px;
+            margin-bottom: 20px;
+        }
+
+        .certificate-meta div {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .certificate-meta i {
+            color: var(--primary);
+            width: 17px;
+            text-align: center;
+        }
+
+        .certificate-button {
+            width: 100%;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            background: white;
+            border: 1px solid var(--primary);
+            border-radius: 5px;
+            color: var(--primary);
+            padding: 12px 15px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-top: auto;
+            transition: 0.25s ease;
+        }
+
+        a.certificate-button:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .certificate-button.pending {
+            border-color: var(--border);
+            background: #FAF7F8;
+            color: var(--muted);
+            cursor: default;
+        }
+
+        .achievement-note {
+            margin-top: 30px;
+            padding: 22px 26px;
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--secondary);
+            border-radius: 7px;
+            background: white;
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .achievement-note i {
+            color: var(--primary);
+            font-size: 25px;
+            flex-shrink: 0;
+        }
+
+        .achievement-note p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
         /* CONTENT PLACEHOLDERS */
 
         .content-placeholder {
@@ -1320,6 +1536,10 @@
                 padding: 60px 0;
             }
 
+            .certificate-preview {
+                height: 210px;
+            }
+
             .footer-grid {
                 flex-direction: column;
                 align-items: flex-start;
@@ -1332,7 +1552,8 @@
 
         @media (max-width: 600px) {
 
-            .current-skills-grid {
+            .current-skills-grid,
+            .achievements-grid {
                 grid-template-columns: 1fr;
             }
 
@@ -1399,6 +1620,23 @@
 
             .ultimate-goal h3 {
                 font-size: 26px;
+            }
+
+            .achievement-content {
+                padding: 22px;
+            }
+
+            .achievement-content h3 {
+                font-size: 21px;
+            }
+
+            .certificate-preview {
+                height: 230px;
+            }
+
+            .achievement-note {
+                align-items: flex-start;
+                padding: 20px;
             }
         }
 
@@ -1488,6 +1726,7 @@
     <!-- NAVIGATION -->
 
     <header>
+
         <div class="navbar">
 
             <a href="#home" class="brand">
@@ -1528,6 +1767,7 @@
             </nav>
 
         </div>
+
     </header>
 
     <main>
@@ -2394,8 +2634,6 @@
 
                 </div>
 
-                <!-- CURRENT SKILLS -->
-
                 <h3 class="skills-subheading">
                     Current Skills
                 </h3>
@@ -2534,8 +2772,6 @@
 
                 </div>
 
-                <!-- PERSONAL SKILLS REFLECTION -->
-
                 <div class="skills-reflection">
 
                     <i class="fa-solid fa-quote-left"></i>
@@ -2582,9 +2818,7 @@
 
                     <div class="roadmap-item">
 
-                        <div class="roadmap-number">
-                            01
-                        </div>
+                        <div class="roadmap-number">01</div>
 
                         <article class="card roadmap-card">
 
@@ -2609,46 +2843,34 @@
                             <ul class="roadmap-goals">
 
                                 <li>
-
                                     <i class="fa-solid fa-circle-check"></i>
-
                                     <span>
                                         Strengthen computer networking
                                         fundamentals.
                                     </span>
-
                                 </li>
 
                                 <li>
-
                                     <i class="fa-solid fa-circle-check"></i>
-
                                     <span>
                                         Improve network configuration
                                         and troubleshooting skills.
                                     </span>
-
                                 </li>
 
                                 <li>
-
                                     <i class="fa-solid fa-circle-check"></i>
-
                                     <span>
                                         Gain practical experience with
                                         cybersecurity tools.
                                     </span>
-
                                 </li>
 
                                 <li>
-
                                     <i class="fa-solid fa-circle-check"></i>
-
                                     <span>
                                         Successfully complete my degree.
                                     </span>
-
                                 </li>
 
                             </ul>
@@ -2661,9 +2883,7 @@
 
                     <div class="roadmap-item">
 
-                        <div class="roadmap-number">
-                            02
-                        </div>
+                        <div class="roadmap-number">02</div>
 
                         <article class="card roadmap-card">
 
@@ -2690,47 +2910,35 @@
                             <ul class="roadmap-goals">
 
                                 <li>
-
                                     <i class="fa-solid fa-circle-check"></i>
-
                                     <span>
                                         Gain industry experience
                                         in cybersecurity.
                                     </span>
-
                                 </li>
 
                                 <li>
-
                                     <i class="fa-solid fa-circle-check"></i>
-
                                     <span>
                                         Pursue relevant professional
                                         certifications.
                                     </span>
-
                                 </li>
 
                                 <li>
-
                                     <i class="fa-solid fa-circle-check"></i>
-
                                     <span>
                                         Develop practical threat analysis
                                         and incident response skills.
                                     </span>
-
                                 </li>
 
                                 <li>
-
                                     <i class="fa-solid fa-circle-check"></i>
-
                                     <span>
                                         Secure a position as a
                                         Cybersecurity Analyst.
                                     </span>
-
                                 </li>
 
                             </ul>
@@ -2743,9 +2951,7 @@
 
                     <div class="roadmap-item">
 
-                        <div class="roadmap-number">
-                            03
-                        </div>
+                        <div class="roadmap-number">03</div>
 
                         <article class="card roadmap-card">
 
@@ -2772,36 +2978,27 @@
                             <ul class="roadmap-goals">
 
                                 <li>
-
                                     <i class="fa-solid fa-circle-check"></i>
-
                                     <span>
                                         Advance towards a senior
                                         cybersecurity role.
                                     </span>
-
                                 </li>
 
                                 <li>
-
                                     <i class="fa-solid fa-circle-check"></i>
-
                                     <span>
                                         Develop expertise in advanced
                                         cybersecurity practices.
                                     </span>
-
                                 </li>
 
                                 <li>
-
                                     <i class="fa-solid fa-circle-check"></i>
-
                                     <span>
                                         Continuously adapt to emerging
                                         technologies and threats.
                                     </span>
-
                                 </li>
 
                             </ul>
@@ -2817,9 +3014,7 @@
                 <div class="ultimate-goal">
 
                     <div class="ultimate-goal-icon">
-
                         <i class="fa-solid fa-flag"></i>
-
                     </div>
 
                     <span class="ultimate-goal-label">
@@ -2840,7 +3035,7 @@
 
         </section>
 
-        <!-- ACHIEVEMENTS -->
+        <!-- ACHIEVEMENTS AND CERTIFICATIONS -->
 
         <section class="section section-alt" id="achievements">
 
@@ -2855,25 +3050,250 @@
                     <h2>Achievements &amp; Certifications</h2>
 
                     <p>
-                        Academic achievements, certifications
-                        and supporting evidence.
+                        A collection of my academic achievements,
+                        technical certifications and continuous
+                        learning experiences.
                     </p>
 
                     <div class="heading-line"></div>
 
                 </div>
 
-                <div class="content-placeholder">
+                <div class="achievements-grid">
 
-                    <h3>
+                    <!-- CATEGORY 1: DEAN'S LIST -->
 
-                        <i class="fa-solid fa-award"></i>
+                    <article class="achievement-card">
 
-                        Achievements and Certifications
+                        <div class="certificate-preview">
 
-                    </h3>
+                            <div class="certificate-placeholder-icon">
+                                <i class="fa-solid fa-award"></i>
+                            </div>
 
-                    <p>Content to be added.</p>
+                            <span class="certificate-preview-label">
+                                Certificate Preview
+                            </span>
+
+                        </div>
+
+                        <div class="achievement-content">
+
+                            <span class="achievement-category">
+                                Academic Excellence
+                            </span>
+
+                            <h3>Dean's List Awards</h3>
+
+                            <p>
+                                Recognition of academic excellence
+                                during my university studies.
+                            </p>
+
+                            <div class="certificate-meta">
+
+                                <div>
+                                    <i class="fa-solid fa-building-columns"></i>
+                                    <span>Institution: To be added</span>
+                                </div>
+
+                                <div>
+                                    <i class="fa-regular fa-calendar"></i>
+                                    <span>Semester / Year: To be added</span>
+                                </div>
+
+                            </div>
+
+                            <span class="certificate-button pending">
+
+                                <i class="fa-regular fa-file-image"></i>
+
+                                Certificate Pending
+
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                    <!-- CATEGORY 2: CYBERSECURITY AND IT -->
+
+                    <article class="achievement-card">
+
+                        <div class="certificate-preview">
+
+                            <div class="certificate-placeholder-icon">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+
+                            <span class="certificate-preview-label">
+                                Certificate Preview
+                            </span>
+
+                        </div>
+
+                        <div class="achievement-content">
+
+                            <span class="achievement-category">
+                                Technical Development
+                            </span>
+
+                            <h3>Cybersecurity &amp; IT Certifications</h3>
+
+                            <p>
+                                Technical certifications and learning
+                                activities related to cybersecurity,
+                                information technology and computing.
+                            </p>
+
+                            <div class="certificate-meta">
+
+                                <div>
+                                    <i class="fa-solid fa-building-columns"></i>
+                                    <span>Issuing Organisation: To be added</span>
+                                </div>
+
+                                <div>
+                                    <i class="fa-regular fa-calendar"></i>
+                                    <span>Year: To be added</span>
+                                </div>
+
+                            </div>
+
+                            <span class="certificate-button pending">
+
+                                <i class="fa-regular fa-file-image"></i>
+
+                                Certificate Pending
+
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                    <!-- CATEGORY 3: SEMINARS AND WORKSHOPS -->
+
+                    <article class="achievement-card">
+
+                        <div class="certificate-preview">
+
+                            <div class="certificate-placeholder-icon">
+                                <i class="fa-solid fa-chalkboard-user"></i>
+                            </div>
+
+                            <span class="certificate-preview-label">
+                                Certificate Preview
+                            </span>
+
+                        </div>
+
+                        <div class="achievement-content">
+
+                            <span class="achievement-category">
+                                Continuous Learning
+                            </span>
+
+                            <h3>Seminars &amp; Workshops</h3>
+
+                            <p>
+                                Participation in educational seminars,
+                                technical workshops and knowledge-sharing
+                                activities.
+                            </p>
+
+                            <div class="certificate-meta">
+
+                                <div>
+                                    <i class="fa-solid fa-building-columns"></i>
+                                    <span>Organiser: To be added</span>
+                                </div>
+
+                                <div>
+                                    <i class="fa-regular fa-calendar"></i>
+                                    <span>Year: To be added</span>
+                                </div>
+
+                            </div>
+
+                            <span class="certificate-button pending">
+
+                                <i class="fa-regular fa-file-image"></i>
+
+                                Certificate Pending
+
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                    <!-- CATEGORY 4: OTHER ACHIEVEMENTS -->
+
+                    <article class="achievement-card">
+
+                        <div class="certificate-preview">
+
+                            <div class="certificate-placeholder-icon">
+                                <i class="fa-solid fa-trophy"></i>
+                            </div>
+
+                            <span class="certificate-preview-label">
+                                Achievement Preview
+                            </span>
+
+                        </div>
+
+                        <div class="achievement-content">
+
+                            <span class="achievement-category">
+                                Personal Accomplishments
+                            </span>
+
+                            <h3>Other Academic Achievements</h3>
+
+                            <p>
+                                Additional academic achievements
+                                and accomplishments throughout
+                                my diploma and degree studies.
+                            </p>
+
+                            <div class="certificate-meta">
+
+                                <div>
+                                    <i class="fa-solid fa-building-columns"></i>
+                                    <span>Institution: To be added</span>
+                                </div>
+
+                                <div>
+                                    <i class="fa-regular fa-calendar"></i>
+                                    <span>Year: To be added</span>
+                                </div>
+
+                            </div>
+
+                            <span class="certificate-button pending">
+
+                                <i class="fa-regular fa-file-image"></i>
+
+                                Evidence Pending
+
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="achievement-note">
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                    <p>
+                        Supporting certificates and academic
+                        evidence will be added to this collection.
+                    </p>
 
                 </div>
 
