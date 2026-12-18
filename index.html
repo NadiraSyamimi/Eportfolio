@@ -1,5 +1,7 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -722,6 +724,69 @@
             color: #F5E9EC;
         }
 
+        /* NEW CAREER EXPLORATION */
+
+        .career-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        .career-card {
+            position: relative;
+            border-top: 3px solid var(--secondary);
+            padding: 30px;
+            overflow: hidden;
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease,
+                        border-color 0.3s ease;
+        }
+
+        .career-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 35px rgba(121, 70, 83, 0.12);
+            border-color: var(--secondary);
+        }
+
+        .career-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 22px;
+        }
+
+        .career-icon {
+            width: 58px;
+            height: 58px;
+            background: var(--blush);
+            color: var(--primary);
+            border-radius: 10px;
+            display: grid;
+            place-items: center;
+            font-size: 24px;
+        }
+
+        .career-number {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 32px;
+            color: var(--secondary);
+            font-weight: 500;
+            line-height: 1;
+        }
+
+        .career-card h3 {
+            color: var(--primary);
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .career-card p {
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
         /* TECHNICAL SKILLS */
 
         .skills-grid {
@@ -878,6 +943,7 @@
                 grid-template-columns: 1fr;
             }
 
+            .career-grid,
             .skills-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
@@ -924,6 +990,7 @@
                 border-bottom: none;
             }
 
+            .career-grid,
             .skills-grid {
                 grid-template-columns: 1fr;
             }
@@ -1385,7 +1452,7 @@
 
         </section>
 
-        <!-- UPDATED ACADEMIC BACKGROUND -->
+        <!-- ACADEMIC BACKGROUND -->
 
         <section class="section section-alt" id="education">
 
@@ -1593,42 +1660,107 @@
 
         </section>
 
-        <!-- CAREER EXPLORATION -->
+        <!-- UPDATED CAREER EXPLORATION -->
+
         <section class="section" id="career">
+
             <div class="container">
+
                 <div class="section-heading">
-                    <span class="section-number">03 / Career Research</span>
+
+                    <span class="section-number">
+                        03 / Career Research
+                    </span>
+
                     <h2>Career Exploration</h2>
-                    <p>Exploring career opportunities that align with my academic background and personal interests.</p>
+
+                    <p>
+                        Exploring career opportunities that align with
+                        my academic background and personal interests.
+                    </p>
+
                     <div class="heading-line"></div>
+
                 </div>
-                <div class="skills-grid">
-                    <article class="card interest-card">
-                        <div style="display:flex;justify-content:space-between;align-items:flex-start;">
-                            <div class="icon-box"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
-                            <span style="font-family: 'Playfair Display', Georgia, serif; font-size:28px; color:var(--secondary);">01</span>
+
+                <div class="career-grid">
+
+                    <!-- CAREER 01 -->
+
+                    <article class="card career-card">
+
+                        <div class="career-card-header">
+
+                            <div class="career-icon">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+
+                            <span class="career-number">01</span>
+
                         </div>
-                        <h3 style="color:var(--primary);">Cybersecurity Analyst</h3>
-                        <p>Protects computer systems, networks and digital assets from cyber threats.</p>
+
+                        <h3>Cybersecurity Analyst</h3>
+
+                        <p>
+                            Protects computer systems, networks
+                            and digital assets from cyber threats
+                            and security breaches.
+                        </p>
+
                     </article>
-                    <article class="card interest-card">
-                        <div style="display:flex;justify-content:space-between;align-items:flex-start;">
-                            <div class="icon-box"><i class="fa-solid fa-network-wired" aria-hidden="true"></i></div>
-                            <span style="font-family: 'Playfair Display', Georgia, serif; font-size:28px; color:var(--secondary);">02</span>
+
+                    <!-- CAREER 02 -->
+
+                    <article class="card career-card">
+
+                        <div class="career-card-header">
+
+                            <div class="career-icon">
+                                <i class="fa-solid fa-network-wired"></i>
+                            </div>
+
+                            <span class="career-number">02</span>
+
                         </div>
-                        <h3 style="color:var(--primary);">Network Security Engineer</h3>
-                        <p>Designs and maintains secure network infrastructures.</p>
+
+                        <h3>Network Security Engineer</h3>
+
+                        <p>
+                            Designs, implements and maintains
+                            secure network infrastructures to
+                            protect data and communication systems.
+                        </p>
+
                     </article>
-                    <article class="card interest-card">
-                        <div style="display:flex;justify-content:space-between;align-items:flex-start;">
-                            <div class="icon-box"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
-                            <span style="font-family: 'Playfair Display', Georgia, serif; font-size:28px; color:var(--secondary);">03</span>
+
+                    <!-- CAREER 03 -->
+
+                    <article class="card career-card">
+
+                        <div class="career-card-header">
+
+                            <div class="career-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+
+                            <span class="career-number">03</span>
+
                         </div>
-                        <h3 style="color:var(--primary);">Software Developer</h3>
-                        <p>Develops secure, functional and user-friendly software applications.</p>
+
+                        <h3>Software Developer</h3>
+
+                        <p>
+                            Designs and develops secure, functional
+                            and user-friendly software applications
+                            to solve real-world problems.
+                        </p>
+
                     </article>
+
                 </div>
+
             </div>
+
         </section>
 
         <!-- SELECTED CAREER -->
@@ -1736,45 +1868,63 @@
                 <div class="skills-grid">
 
                     <article class="card skill-card">
+
                         <div class="icon-box">
                             <i class="fa-solid fa-network-wired"></i>
                         </div>
+
                         <h3>Computer Networking</h3>
+
                     </article>
 
                     <article class="card skill-card">
+
                         <div class="icon-box">
                             <i class="fa-solid fa-shield-halved"></i>
                         </div>
+
                         <h3>Cybersecurity</h3>
+
                     </article>
 
                     <article class="card skill-card">
+
                         <div class="icon-box">
                             <i class="fa-solid fa-code"></i>
                         </div>
+
                         <h3>Programming</h3>
+
                     </article>
 
                     <article class="card skill-card">
+
                         <div class="icon-box">
                             <i class="fa-solid fa-database"></i>
                         </div>
+
                         <h3>Database Management</h3>
+
                     </article>
 
                     <article class="card skill-card">
+
                         <div class="icon-box">
                             <i class="fa-solid fa-lock"></i>
                         </div>
+
                         <h3>Network Security</h3>
+
                     </article>
 
                     <article class="card skill-card">
+
                         <div class="icon-box">
                             <i class="fa-solid fa-lightbulb"></i>
                         </div>
+
                         <h3>Problem Solving</h3>
+
                     </article>
 
                 </div>
