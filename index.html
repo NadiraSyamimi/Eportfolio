@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-Portfolio | CSA30203</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fc;
+            color: #263247;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #14243b;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: #8cb8ff;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #8cb8ff;
+        }
+
+        .hero {
+            padding: 90px 10%;
+            background: linear-gradient(135deg, #14243b, #315b91);
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        .hero h2 {
+            color: #9bc5ff;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 750px;
+            margin: 0 auto 15px;
+        }
+
+        .welcome-text {
+            color: #9bc5ff;
+            font-size: 14px;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 65px 10%;
+        }
+
+        .section h2 {
+            color: #18365e;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 15px 0;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .card h3 {
+            color: #315b91;
+            margin-bottom: 10px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #e1ebfa;
+            color: #18365e;
+            padding: 10px 18px;
+            border-radius: 20px;
+        }
+
+        footer {
+            background: #14243b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                text-align: center;
+                gap: 12px;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            nav a {
+                font-size: 13px;
+            }
+
+            .hero {
+                padding: 60px 6%;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .hero h2 {
+                font-size: 22px;
+            }
+
+            .section {
+                padding: 40px 6%;
+            }
+
+            .card {
+                padding: 20px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION MENU -->
+
+    <header>
+
+        <h2>My Portfolio</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#education">Education</a>
+            <a href="#career">Career Exploration</a>
+            <a href="#selected-career">Selected Career</a>
+            <a href="#future">Future Prospects</a>
+            <a href="#skills">Skills &amp; Gaps</a>
+            <a href="#development">Development Plan</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#reflection">Reflection</a>
+            <a href="#references">References</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <p class="welcome-text">
+            WELCOME TO MY E-PORTFOLIO
+        </p>
+
+        <h1>WAN NUR NADIRA SYAMIMI</h1>
+
+        <h2>Aspiring Cybersecurity Analyst</h2>
+
+        <p>
+            Computer Science Student |
+            Computer Network Security |
+            Universiti Sultan Zainal Abidin (UniSZA)
+        </p>
+
+        <p>
+            I am a Computer Science student specialising in
+            Computer Network Security with a strong interest
+            in cybersecurity, network protection and secure
+            computing systems.
+        </p>
+
+        <p>
+            This e-Portfolio presents my academic background,
+            career exploration, technical competencies,
+            achievements and personal career development plan
+            towards becoming a Cybersecurity Analyst.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT ME SECTION -->
+
+    <section class="section" id="about">
+
+        <h2>About Me</h2>
+
+        <div class="card">
+
+            <h3>My Introduction</h3>
+
+            <p>
+                Welcome to my e-Portfolio for CSA30203 -
+                Special Topics in Computer Network Security.
+                This portfolio showcases my academic background,
+                technical achievements, career interests and
+                personal development towards becoming a
+                Cybersecurity Analyst.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ACADEMIC BACKGROUND SECTION -->
+
+    <section class="section" id="education">
+
+        <h2>Academic Background</h2>
+
+        <div class="card">
+
+            <h3>Diploma in Computer Science</h3>
+
+            <p>
+                My previous academic qualification in
+                Computer Science.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Bachelor's Degree in Computer Science</h3>
+
+            <p>
+                Specialisation: Computer Network Security
+            </p>
+
+            <p>
+                Universiti Sultan Zainal Abidin (UniSZA)
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CAREER EXPLORATION SECTION -->
+    <!-- To be developed -->
+
+
+    <!-- SELECTED CAREER SECTION -->
+    <!-- To be developed -->
+
+
+    <!-- FUTURE PROSPECTS SECTION -->
+    <!-- To be developed -->
+
+
+    <!-- TECHNICAL SKILLS SECTION -->
+
+    <section class="section" id="skills">
+
+        <h2>My Technical Interests &amp; Skills</h2>
+
+        <div class="skills">
+
+            <span>Computer Networking</span>
+            <span>Cybersecurity</span>
+            <span>Programming</span>
+            <span>Database Management</span>
+            <span>Network Security</span>
+            <span>Problem Solving</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- PERSONAL CAREER DEVELOPMENT PLAN -->
+    <!-- To be developed -->
+
+
+    <!-- ACHIEVEMENTS AND CERTIFICATIONS -->
+    <!-- To be developed -->
+
+
+    <!-- PERSONAL REFLECTION SECTION -->
+    <!-- To be developed -->
+
+
+    <!-- SUPPORTING EVIDENCE AND REFERENCES -->
+    <!-- To be developed -->
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            CSA30203 - Special Topics in Computer Network Security
+        </p>
+
+        <p>
+            Individual E-Portfolio | UniSZA
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
