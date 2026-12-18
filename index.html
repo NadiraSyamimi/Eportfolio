@@ -23,11 +23,7 @@
     --shadow: 0 8px 30px rgba(74,42,53,0.06);
 }
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+* { margin: 0; padding: 0; box-sizing: border-box; }
 
 html {
     scroll-behavior: smooth;
@@ -41,29 +37,16 @@ body {
     line-height: 1.8;
 }
 
-h1, h2, h3 {
-    line-height: 1.3;
-}
+h1,h2,h3 { line-height: 1.3; }
+a { text-decoration: none; color: inherit; }
+button { font: inherit; }
 
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-button {
-    font: inherit;
-}
-
-a:focus-visible,
-button:focus-visible {
+a:focus-visible,button:focus-visible {
     outline: 3px solid var(--secondary);
     outline-offset: 5px;
 }
 
-.container {
-    width: min(88%, 1200px);
-    margin: auto;
-}
+.container { width: min(88%,1200px); margin: auto; }
 
 /* NAVIGATION */
 
@@ -87,15 +70,10 @@ header {
     gap: 25px;
 }
 
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    flex-shrink: 0;
-}
+.brand { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
 
 .brand-logo {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: 32px;
     font-weight: 700;
     color: var(--primary);
@@ -127,13 +105,10 @@ nav a {
     font-size: 12px;
     font-weight: 500;
     position: relative;
-    transition: color 0.25s;
+    transition: color .25s;
 }
 
-nav a:hover,
-nav a.active {
-    color: var(--primary);
-}
+nav a:hover,nav a.active { color: var(--primary); }
 
 nav a.active::after {
     content: '';
@@ -190,7 +165,7 @@ nav a.active::after {
 }
 
 .hero h1 {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: clamp(40px,5vw,70px);
     font-weight: 500;
     line-height: 1.15;
@@ -198,10 +173,7 @@ nav a.active::after {
     margin-bottom: 22px;
 }
 
-.hero h1 span {
-    display: block;
-    color: var(--primary);
-}
+.hero h1 span { display: block; color: var(--primary); }
 
 .hero h2 {
     font-size: 21px;
@@ -233,7 +205,7 @@ nav a.active::after {
     border-radius: 5px;
     font-size: 13px;
     font-weight: 600;
-    transition: 0.25s;
+    transition: .25s;
 }
 
 .btn-primary {
@@ -242,18 +214,9 @@ nav a.active::after {
     border: 1px solid var(--primary);
 }
 
-.btn-primary:hover {
-    background: #603541;
-}
-
-.btn-outline {
-    border: 1px solid var(--primary);
-    color: var(--primary);
-}
-
-.btn-outline:hover {
-    background: var(--blush);
-}
+.btn-primary:hover { background: #603541; }
+.btn-outline { border: 1px solid var(--primary); color: var(--primary); }
+.btn-outline:hover { background: var(--blush); }
 
 /* PROFILE PHOTO */
 
@@ -279,7 +242,7 @@ nav a.active::after {
     border-radius: 50%;
     padding: 12px;
     margin-bottom: 28px;
-    box-shadow: 0 10px 35px rgba(121,70,83,0.12);
+    box-shadow: 0 10px 35px rgba(121,70,83,.12);
 }
 
 .profile-photo {
@@ -345,9 +308,7 @@ nav a.active::after {
     border-right: 1px solid var(--border);
 }
 
-.info-item:last-child {
-    border-right: none;
-}
+.info-item:last-child { border-right: none; }
 
 .info-item i {
     font-size: 22px;
@@ -372,17 +333,9 @@ nav a.active::after {
 
 /* GENERAL SECTIONS */
 
-.section {
-    padding: 85px 0;
-}
-
-.section-alt {
-    background: #F7F0F2;
-}
-
-.section-heading {
-    margin-bottom: 40px;
-}
+.section { padding: 85px 0; }
+.section-alt { background: #F7F0F2; }
+.section-heading { margin-bottom: 40px; }
 
 .section-number {
     display: block;
@@ -395,16 +348,13 @@ nav a.active::after {
 }
 
 .section-heading h2 {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: clamp(30px,4vw,42px);
     font-weight: 500;
     margin-bottom: 12px;
 }
 
-.section-heading p {
-    color: var(--muted);
-    font-size: 14px;
-}
+.section-heading p { color: var(--muted); font-size: 14px; }
 
 .heading-line {
     width: 45px;
@@ -419,7 +369,7 @@ nav a.active::after {
     border-radius: 9px;
     padding: 32px;
     box-shadow: var(--shadow);
-    transition: transform 0.25s, border-color 0.25s;
+    transition: transform .25s,border-color .25s;
 }
 
 .card:hover {
@@ -427,20 +377,9 @@ nav a.active::after {
     border-color: var(--secondary);
 }
 
-.card h3 {
-    font-size: 19px;
-    font-weight: 600;
-    margin-bottom: 12px;
-}
-
-.card p {
-    color: var(--muted);
-    font-size: 15px;
-}
-
-.card p + p {
-    margin-top: 14px;
-}
+.card h3 { font-size: 19px; font-weight: 600; margin-bottom: 12px; }
+.card p { color: var(--muted); font-size: 15px; }
+.card p + p { margin-top: 14px; }
 
 .icon-box {
     width: 48px;
@@ -476,7 +415,7 @@ nav a.active::after {
 }
 
 .personal-details h3 {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: 25px;
     font-weight: 500;
     margin-bottom: 20px;
@@ -484,12 +423,10 @@ nav a.active::after {
 
 .detail-row {
     padding: 13px 0;
-    border-bottom: 1px solid rgba(255,255,255,0.18);
+    border-bottom: 1px solid rgba(255,255,255,.18);
 }
 
-.detail-row:last-child {
-    border-bottom: none;
-}
+.detail-row:last-child { border-bottom: none; }
 
 .detail-row small {
     display: flex;
@@ -502,26 +439,13 @@ nav a.active::after {
     margin-bottom: 5px;
 }
 
-.detail-row small i {
-    width: 15px;
-    font-size: 12px;
-    text-align: center;
-}
-
-.detail-row p {
-    font-size: 14px;
-    overflow-wrap: anywhere;
-}
+.detail-row small i { width: 15px; font-size: 12px; text-align: center; }
+.detail-row p { font-size: 14px; overflow-wrap: anywhere; }
 
 /* AREAS OF INTEREST */
 
-.interests-section {
-    margin-top: 50px;
-}
-
-.interests-section .section-heading h2 {
-    font-size: 30px;
-}
+.interests-section { margin-top: 50px; }
+.interests-section .section-heading h2 { font-size: 30px; }
 
 .interests-grid {
     display: grid;
@@ -535,11 +459,7 @@ nav a.active::after {
     border-top: 3px solid var(--secondary);
 }
 
-.interest-card .icon-box {
-    width: 55px;
-    height: 55px;
-    font-size: 23px;
-}
+.interest-card .icon-box { width: 55px; height: 55px; font-size: 23px; }
 
 .interest-tags {
     display: flex;
@@ -574,7 +494,7 @@ nav a.active::after {
 }
 
 .personal-quote p {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     color: var(--primary);
     font-size: 20px;
     font-style: italic;
@@ -582,10 +502,7 @@ nav a.active::after {
 
 /* ACADEMIC BACKGROUND */
 
-.timeline {
-    position: relative;
-    padding-left: 35px;
-}
+.timeline { position: relative; padding-left: 35px; }
 
 .timeline::before {
     content: '';
@@ -597,14 +514,8 @@ nav a.active::after {
     background: var(--secondary);
 }
 
-.timeline-item {
-    position: relative;
-    margin-bottom: 25px;
-}
-
-.timeline-item:last-child {
-    margin-bottom: 0;
-}
+.timeline-item { position: relative; margin-bottom: 25px; }
+.timeline-item:last-child { margin-bottom: 0; }
 
 .timeline-dot {
     position: absolute;
@@ -629,14 +540,8 @@ nav a.active::after {
     margin-bottom: 15px;
 }
 
-.education-card {
-    border-left: 4px solid var(--secondary);
-}
-
-.education-card h3 {
-    font-size: 22px;
-    margin-bottom: 18px;
-}
+.education-card { border-left: 4px solid var(--secondary); }
+.education-card h3 { font-size: 22px; margin-bottom: 18px; }
 
 .education-meta {
     display: flex;
@@ -653,11 +558,7 @@ nav a.active::after {
     color: var(--muted);
 }
 
-.education-meta i {
-    width: 20px;
-    color: var(--primary);
-    text-align: center;
-}
+.education-meta i { width: 20px; color: var(--primary); text-align: center; }
 
 .education-description {
     padding-top: 18px;
@@ -673,14 +574,14 @@ nav a.active::after {
     color: white;
     border-radius: 10px;
     text-align: center;
-    box-shadow: 0 10px 30px rgba(121,70,83,0.15);
+    box-shadow: 0 10px 30px rgba(121,70,83,.15);
 }
 
 .cgpa-icon {
     width: 65px;
     height: 65px;
     border-radius: 50%;
-    background: rgba(255,255,255,0.15);
+    background: rgba(255,255,255,.15);
     display: grid;
     place-items: center;
     font-size: 28px;
@@ -696,44 +597,35 @@ nav a.active::after {
 }
 
 .cgpa-value {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: 60px;
     line-height: 1.3;
     font-weight: 600;
     margin: 12px 0;
 }
 
-.cgpa-value span {
-    font-size: 24px;
-    font-weight: 400;
-    color: #F1DCE3;
-}
-
-.cgpa-description {
-    font-size: 14px;
-    color: #F5E9EC;
-}
+.cgpa-value span { font-size: 24px; font-weight: 400; color: #F1DCE3; }
+.cgpa-description { font-size: 14px; color: #F5E9EC; }
 
 /* CAREER EXPLORATION */
 
-.career-grid {
+.career-grid,.future-grid {
     display: grid;
     grid-template-columns: repeat(3,minmax(0,1fr));
     gap: 25px;
 }
 
-.career-card {
+.career-card,.future-card {
     position: relative;
     border-top: 3px solid var(--secondary);
     padding: 30px;
     overflow: hidden;
-    transition: 0.3s ease;
+    transition: .3s ease;
 }
 
-.career-card:hover,
-.future-card:hover {
+.career-card:hover,.future-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 15px 35px rgba(121,70,83,0.12);
+    box-shadow: 0 15px 35px rgba(121,70,83,.12);
     border-color: var(--secondary);
 }
 
@@ -745,7 +637,7 @@ nav a.active::after {
     margin-bottom: 22px;
 }
 
-.career-icon {
+.career-icon,.future-icon {
     width: 58px;
     height: 58px;
     background: var(--blush);
@@ -757,22 +649,20 @@ nav a.active::after {
 }
 
 .career-number {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: 32px;
     color: var(--secondary);
     font-weight: 500;
     line-height: 1;
 }
 
-.career-card h3,
-.future-card h3 {
+.career-card h3,.future-card h3 {
     color: var(--primary);
     font-size: 20px;
     margin-bottom: 15px;
 }
 
-.career-card p,
-.future-card p {
+.career-card p,.future-card p {
     color: var(--muted);
     font-size: 14px;
     line-height: 1.8;
@@ -789,13 +679,13 @@ nav a.active::after {
     padding: 50px 25px;
     border-radius: 10px;
     margin-bottom: 25px;
-    box-shadow: 0 10px 30px rgba(121,70,83,0.15);
+    box-shadow: 0 10px 30px rgba(121,70,83,.15);
 }
 
 .selected-career-icon {
     width: 85px;
     height: 85px;
-    background: rgba(255,255,255,0.15);
+    background: rgba(255,255,255,.15);
     border-radius: 50%;
     display: grid;
     place-items: center;
@@ -813,7 +703,7 @@ nav a.active::after {
 }
 
 .selected-career-card h3 {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: clamp(28px,4vw,40px);
     font-weight: 500;
     margin-bottom: 15px;
@@ -827,53 +717,20 @@ nav a.active::after {
     margin: auto;
 }
 
-.career-reason {
-    border-left: 4px solid var(--secondary);
-}
-
-.career-reason h3 {
-    color: var(--primary);
-}
+.career-reason { border-left: 4px solid var(--secondary); }
+.career-reason h3 { color: var(--primary); }
 
 /* FUTURE PROSPECTS */
 
-.future-grid {
-    display: grid;
-    grid-template-columns: repeat(3,minmax(0,1fr));
-    gap: 25px;
-}
-
-.future-card {
-    position: relative;
-    overflow: hidden;
-    padding: 32px;
-    border-top: 3px solid var(--secondary);
-    transition: 0.3s ease;
-}
-
-.future-icon {
-    width: 58px;
-    height: 58px;
-    display: grid;
-    place-items: center;
-    background: var(--blush);
-    color: var(--primary);
-    border-radius: 10px;
-    font-size: 24px;
-    margin-bottom: 24px;
-    transition: 0.3s ease;
-}
-
-.future-card:hover .future-icon {
-    background: var(--primary);
-    color: white;
-}
+.future-card { padding: 32px; }
+.future-icon { margin-bottom: 24px; transition: .3s ease; }
+.future-card:hover .future-icon { background: var(--primary); color: white; }
 
 /* SKILLS AND GAPS */
 
 .skills-subheading {
     color: var(--primary);
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: 26px;
     margin-bottom: 22px;
 }
@@ -884,18 +741,9 @@ nav a.active::after {
     gap: 25px;
 }
 
-.current-skill-card {
-    border-top: 3px solid var(--secondary);
-}
-
-.current-skill-card h3 {
-    color: var(--primary);
-    font-size: 19px;
-}
-
-.current-skill-card p {
-    font-size: 14px;
-}
+.current-skill-card { border-top: 3px solid var(--secondary); }
+.current-skill-card h3 { color: var(--primary); font-size: 19px; }
+.current-skill-card p { font-size: 14px; }
 
 .gap-panel {
     margin-top: 35px;
@@ -907,36 +755,29 @@ nav a.active::after {
 }
 
 .gap-panel h3 {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: 28px;
     font-weight: 500;
     margin-bottom: 10px;
 }
 
-.gap-description {
-    color: #F5E9EC;
-    font-size: 14px;
-    margin-bottom: 20px;
-}
+.gap-description { color: #F5E9EC; font-size: 14px; margin-bottom: 20px; }
 
 .gap-item {
     display: flex;
     align-items: flex-start;
     gap: 20px;
     padding: 22px 0;
-    border-bottom: 1px solid rgba(255,255,255,0.18);
+    border-bottom: 1px solid rgba(255,255,255,.18);
 }
 
-.gap-item:last-child {
-    border-bottom: none;
-    padding-bottom: 0;
-}
+.gap-item:last-child { border-bottom: none; padding-bottom: 0; }
 
 .gap-icon {
     width: 48px;
     height: 48px;
     flex-shrink: 0;
-    background: rgba(255,255,255,0.15);
+    background: rgba(255,255,255,.15);
     border-radius: 8px;
     display: grid;
     place-items: center;
@@ -944,16 +785,8 @@ nav a.active::after {
     color: white;
 }
 
-.gap-item h4 {
-    font-size: 17px;
-    font-weight: 600;
-    margin-bottom: 6px;
-}
-
-.gap-item p {
-    color: #F5E9EC;
-    font-size: 14px;
-}
+.gap-item h4 { font-size: 17px; font-weight: 600; margin-bottom: 6px; }
+.gap-item p { color: #F5E9EC; font-size: 14px; }
 
 .skills-reflection {
     margin-top: 25px;
@@ -972,7 +805,7 @@ nav a.active::after {
 }
 
 .skills-reflection p {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     color: var(--primary);
     font-size: 19px;
     font-style: italic;
@@ -1000,9 +833,7 @@ nav a.active::after {
     background: linear-gradient(to bottom,var(--primary),var(--secondary));
 }
 
-.roadmap-item {
-    position: relative;
-}
+.roadmap-item { position: relative; }
 
 .roadmap-number {
     position: absolute;
@@ -1015,7 +846,7 @@ nav a.active::after {
     border-radius: 50%;
     background: var(--primary);
     color: white;
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: 19px;
     font-weight: 600;
     border: 4px solid var(--background);
@@ -1044,13 +875,10 @@ nav a.active::after {
     background: var(--blush);
     color: var(--primary);
     font-size: 24px;
-    transition: 0.3s ease;
+    transition: .3s ease;
 }
 
-.roadmap-card:hover .roadmap-icon {
-    background: var(--primary);
-    color: white;
-}
+.roadmap-card:hover .roadmap-icon { background: var(--primary); color: white; }
 
 .roadmap-label {
     display: block;
@@ -1063,7 +891,7 @@ nav a.active::after {
 }
 
 .roadmap-header h3 {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: 25px;
     font-weight: 500;
     color: var(--text);
@@ -1102,14 +930,14 @@ nav a.active::after {
     border-radius: 10px;
     color: white;
     text-align: center;
-    box-shadow: 0 10px 30px rgba(121,70,83,0.15);
+    box-shadow: 0 10px 30px rgba(121,70,83,.15);
 }
 
 .ultimate-goal-icon {
     width: 65px;
     height: 65px;
     border-radius: 50%;
-    background: rgba(255,255,255,0.15);
+    background: rgba(255,255,255,.15);
     display: grid;
     place-items: center;
     margin: 0 auto 20px;
@@ -1126,7 +954,7 @@ nav a.active::after {
 }
 
 .ultimate-goal h3 {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: 30px;
     font-weight: 500;
     margin-bottom: 15px;
@@ -1156,12 +984,12 @@ nav a.active::after {
     box-shadow: var(--shadow);
     display: flex;
     flex-direction: column;
-    transition: 0.3s ease;
+    transition: .3s ease;
 }
 
 .achievement-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 15px 35px rgba(121,70,83,0.13);
+    box-shadow: 0 15px 35px rgba(121,70,83,.13);
     border-color: var(--secondary);
 }
 
@@ -1183,7 +1011,7 @@ nav a.active::after {
     content: '';
     position: absolute;
     inset: 12px;
-    border: 1px solid rgba(121,70,83,0.15);
+    border: 1px solid rgba(121,70,83,.15);
     border-radius: 4px;
     pointer-events: none;
 }
@@ -1193,7 +1021,7 @@ nav a.active::after {
     position: absolute;
     width: 180px;
     height: 180px;
-    border: 1px solid rgba(121,70,83,0.09);
+    border: 1px solid rgba(121,70,83,.09);
     border-radius: 50%;
     right: -65px;
     bottom: -65px;
@@ -1206,16 +1034,14 @@ nav a.active::after {
     border-radius: 50%;
     display: grid;
     place-items: center;
-    background: rgba(255,255,255,0.75);
+    background: rgba(255,255,255,.75);
     color: var(--primary);
     font-size: 34px;
-    box-shadow: 0 5px 20px rgba(121,70,83,0.08);
-    transition: transform 0.3s ease;
+    box-shadow: 0 5px 20px rgba(121,70,83,.08);
+    transition: transform .3s ease;
 }
 
-.achievement-card:hover .certificate-placeholder-icon {
-    transform: scale(1.08);
-}
+.achievement-card:hover .certificate-placeholder-icon { transform: scale(1.08); }
 
 .certificate-preview-label {
     color: var(--primary);
@@ -1232,11 +1058,29 @@ nav a.active::after {
     object-fit: contain;
     padding: 10px;
     background: #FAF7F8;
-    transition: transform 0.3s ease;
+    transition: transform .3s ease;
 }
 
-.achievement-card:hover .certificate-image {
-    transform: scale(1.03);
+.achievement-card:hover .certificate-image { transform: scale(1.03); }
+
+/* CISCO DIGITAL BADGES */
+
+.badge-preview {
+    background: #FAF7F8;
+    padding: 20px;
+    height: 245px;
+}
+
+.badge-preview::before,
+.badge-preview::after {
+    display: none;
+}
+
+.badge-preview .certificate-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 5px;
 }
 
 .achievement-content {
@@ -1261,7 +1105,7 @@ nav a.active::after {
 }
 
 .achievement-content h3 {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     color: var(--primary);
     font-size: 23px;
     font-weight: 600;
@@ -1292,11 +1136,7 @@ nav a.active::after {
     color: var(--muted);
 }
 
-.certificate-meta i {
-    color: var(--primary);
-    width: 17px;
-    text-align: center;
-}
+.certificate-meta i { color: var(--primary); width: 17px; text-align: center; }
 
 .certificate-button {
     width: 100%;
@@ -1312,13 +1152,10 @@ nav a.active::after {
     font-size: 12px;
     font-weight: 600;
     margin-top: auto;
-    transition: 0.25s ease;
+    transition: .25s ease;
 }
 
-a.certificate-button:hover {
-    background: var(--primary);
-    color: white;
-}
+a.certificate-button:hover { background: var(--primary); color: white; }
 
 .certificate-button.pending {
     border-color: var(--border);
@@ -1339,24 +1176,12 @@ a.certificate-button:hover {
     gap: 18px;
 }
 
-.achievement-note i {
-    color: var(--primary);
-    font-size: 25px;
-    flex-shrink: 0;
-}
-
-.achievement-note p {
-    color: var(--muted);
-    font-size: 14px;
-}
+.achievement-note i { color: var(--primary); font-size: 25px; flex-shrink: 0; }
+.achievement-note p { color: var(--muted); font-size: 14px; }
 
 /* PERSONAL REFLECTION */
 
-.reflection-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
-}
+.reflection-grid { display: flex; flex-direction: column; gap: 25px; }
 
 .reflection-card {
     position: relative;
@@ -1370,12 +1195,12 @@ a.certificate-button:hover {
     border-radius: 9px;
     box-shadow: var(--shadow);
     overflow: hidden;
-    transition: 0.3s ease;
+    transition: .3s ease;
 }
 
 .reflection-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 15px 35px rgba(121,70,83,0.10);
+    box-shadow: 0 15px 35px rgba(121,70,83,.10);
     border-color: var(--secondary);
 }
 
@@ -1389,18 +1214,11 @@ a.certificate-button:hover {
     color: var(--primary);
     border-radius: 10px;
     font-size: 26px;
-    transition: 0.3s ease;
+    transition: .3s ease;
 }
 
-.reflection-card:hover .reflection-icon {
-    background: var(--primary);
-    color: white;
-}
-
-.reflection-content {
-    flex: 1;
-    min-width: 0;
-}
+.reflection-card:hover .reflection-icon { background: var(--primary); color: white; }
+.reflection-content { flex: 1; min-width: 0; }
 
 .reflection-label {
     display: block;
@@ -1413,18 +1231,14 @@ a.certificate-button:hover {
 }
 
 .reflection-content h3 {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: 25px;
     font-weight: 600;
     color: var(--primary);
     margin-bottom: 12px;
 }
 
-.reflection-content p {
-    color: var(--muted);
-    font-size: 15px;
-    line-height: 1.9;
-}
+.reflection-content p { color: var(--muted); font-size: 15px; line-height: 1.9; }
 
 .reflection-quote {
     position: relative;
@@ -1435,43 +1249,37 @@ a.certificate-button:hover {
     background: linear-gradient(135deg,#794653,#A66E7D);
     color: white;
     text-align: center;
-    box-shadow: 0 10px 30px rgba(121,70,83,0.15);
+    box-shadow: 0 10px 30px rgba(121,70,83,.15);
+}
+
+.reflection-quote::before,.reflection-quote::after {
+    content: '';
+    position: absolute;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 50%;
+    pointer-events: none;
 }
 
 .reflection-quote::before {
-    content: '';
-    position: absolute;
     width: 220px;
     height: 220px;
-    border: 1px solid rgba(255,255,255,0.12);
-    border-radius: 50%;
     top: -110px;
     left: -60px;
-    pointer-events: none;
 }
 
 .reflection-quote::after {
-    content: '';
-    position: absolute;
     width: 250px;
     height: 250px;
-    border: 1px solid rgba(255,255,255,0.12);
-    border-radius: 50%;
     bottom: -140px;
     right: -50px;
-    pointer-events: none;
 }
 
-.reflection-quote i {
-    font-size: 35px;
-    color: #E8CDD5;
-    margin-bottom: 22px;
-}
+.reflection-quote i { font-size: 35px; color: #E8CDD5; margin-bottom: 22px; }
 
 .reflection-quote blockquote {
     position: relative;
     z-index: 1;
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: clamp(22px,3vw,32px);
     font-weight: 400;
     font-style: italic;
@@ -1499,7 +1307,7 @@ a.certificate-button:hover {
 /* SUPPORTING EVIDENCE AND REFERENCES */
 
 .references-subheading {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: 26px;
     font-weight: 600;
     color: var(--primary);
@@ -1523,13 +1331,13 @@ a.certificate-button:hover {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    transition: 0.3s ease;
+    transition: .3s ease;
 }
 
 .evidence-card:hover {
     transform: translateY(-5px);
     border-color: var(--secondary);
-    box-shadow: 0 15px 35px rgba(121,70,83,0.10);
+    box-shadow: 0 15px 35px rgba(121,70,83,.10);
 }
 
 .evidence-icon {
@@ -1542,25 +1350,12 @@ a.certificate-button:hover {
     border-radius: 9px;
     font-size: 25px;
     margin-bottom: 20px;
-    transition: 0.3s ease;
+    transition: .3s ease;
 }
 
-.evidence-card:hover .evidence-icon {
-    background: var(--primary);
-    color: white;
-}
-
-.evidence-card h3 {
-    color: var(--primary);
-    font-size: 20px;
-    margin-bottom: 12px;
-}
-
-.evidence-card p {
-    color: var(--muted);
-    font-size: 14px;
-    margin-bottom: 22px;
-}
+.evidence-card:hover .evidence-icon { background: var(--primary); color: white; }
+.evidence-card h3 { color: var(--primary); font-size: 20px; margin-bottom: 12px; }
+.evidence-card p { color: var(--muted); font-size: 14px; margin-bottom: 22px; }
 
 .evidence-link {
     display: inline-flex;
@@ -1574,19 +1369,10 @@ a.certificate-button:hover {
     border-bottom: 1px solid var(--secondary);
 }
 
-.evidence-link i {
-    transition: transform 0.25s ease;
-}
+.evidence-link i { transition: transform .25s ease; }
+.evidence-link:hover i { transform: translateX(5px); }
 
-.evidence-link:hover i {
-    transform: translateX(5px);
-}
-
-.references-list {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-}
+.references-list { display: flex; flex-direction: column; gap: 18px; }
 
 .reference-card {
     display: flex;
@@ -1597,13 +1383,13 @@ a.certificate-button:hover {
     border-radius: 8px;
     padding: 25px;
     box-shadow: var(--shadow);
-    transition: 0.3s ease;
+    transition: .3s ease;
 }
 
 .reference-card:hover {
     transform: translateY(-3px);
     border-color: var(--secondary);
-    box-shadow: 0 12px 30px rgba(121,70,83,0.10);
+    box-shadow: 0 12px 30px rgba(121,70,83,.10);
 }
 
 .reference-icon {
@@ -1616,18 +1402,11 @@ a.certificate-button:hover {
     background: var(--blush);
     color: var(--primary);
     font-size: 23px;
-    transition: 0.3s ease;
+    transition: .3s ease;
 }
 
-.reference-card:hover .reference-icon {
-    background: var(--primary);
-    color: white;
-}
-
-.reference-content {
-    flex: 1;
-    min-width: 0;
-}
+.reference-card:hover .reference-icon { background: var(--primary); color: white; }
+.reference-content { flex: 1; min-width: 0; }
 
 .reference-category {
     display: block;
@@ -1639,17 +1418,8 @@ a.certificate-button:hover {
     margin-bottom: 6px;
 }
 
-.reference-content h3 {
-    color: var(--primary);
-    font-size: 18px;
-    margin-bottom: 7px;
-}
-
-.reference-content p {
-    font-size: 13px;
-    color: var(--muted);
-    line-height: 1.8;
-}
+.reference-content h3 { color: var(--primary); font-size: 18px; margin-bottom: 7px; }
+.reference-content p { font-size: 13px; color: var(--muted); line-height: 1.8; }
 
 .reference-domain {
     display: block;
@@ -1668,7 +1438,7 @@ a.certificate-button:hover {
     place-items: center;
     color: var(--primary);
     flex-shrink: 0;
-    transition: 0.3s ease;
+    transition: .3s ease;
 }
 
 .reference-card:hover .reference-arrow {
@@ -1689,24 +1459,12 @@ a.certificate-button:hover {
     gap: 16px;
 }
 
-.references-note i {
-    color: var(--primary);
-    font-size: 24px;
-    flex-shrink: 0;
-}
-
-.references-note p {
-    color: var(--muted);
-    font-size: 13px;
-}
+.references-note i { color: var(--primary); font-size: 24px; flex-shrink: 0; }
+.references-note p { color: var(--muted); font-size: 13px; }
 
 /* FOOTER */
 
-footer {
-    background: #33292D;
-    color: white;
-    padding: 45px 0 25px;
-}
+footer { background: #33292D; color: white; padding: 45px 0 25px; }
 
 .footer-grid {
     display: flex;
@@ -1717,23 +1475,17 @@ footer {
 }
 
 .footer-name {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: 'Playfair Display',Georgia,serif;
     font-size: 24px;
     font-weight: 500;
     margin-bottom: 10px;
 }
 
-footer p {
-    font-size: 13px;
-    color: #DDCDD3;
-}
-
-.footer-course {
-    text-align: right;
-}
+footer p { font-size: 13px; color: #DDCDD3; }
+.footer-course { text-align: right; }
 
 .footer-bottom {
-    border-top: 1px solid rgba(255,255,255,0.15);
+    border-top: 1px solid rgba(255,255,255,.15);
     padding-top: 22px;
     text-align: center;
 }
@@ -1757,16 +1509,12 @@ footer p {
     box-shadow: var(--shadow);
 }
 
-.back-to-top.show {
-    display: grid;
-}
+.back-to-top.show { display: grid; }
 
 /* RESPONSIVE DESIGN */
 
-@media (max-width: 1200px) {
-    .menu-toggle {
-        display: block;
-    }
+@media (max-width:1200px) {
+    .menu-toggle { display: block; }
 
     nav {
         display: none;
@@ -1787,85 +1535,32 @@ footer p {
         align-items: flex-start;
     }
 
-    nav a {
-        font-size: 14px;
-        padding: 5px 0;
-    }
+    nav a { font-size: 14px; padding: 5px 0; }
 }
 
-@media (max-width: 800px) {
-    .hero {
-        padding: 60px 0;
-    }
-
-    .hero-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-
-    .profile-panel {
-        min-height: 340px;
-    }
-
-    .profile-ring {
-        width: 230px;
-    }
-
-    .about-grid,
-    .interests-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .career-grid,
-    .future-grid {
-        grid-template-columns: repeat(2,1fr);
-    }
-
-    .section {
-        padding: 60px 0;
-    }
-
-    .certificate-preview {
-        height: 210px;
-    }
-
-    .footer-grid {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .footer-course {
-        text-align: left;
-    }
+@media (max-width:800px) {
+    .hero { padding: 60px 0; }
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    .profile-panel { min-height: 340px; }
+    .profile-ring { width: 230px; }
+    .about-grid,.interests-grid { grid-template-columns: 1fr; }
+    .career-grid,.future-grid { grid-template-columns: repeat(2,1fr); }
+    .section { padding: 60px 0; }
+    .certificate-preview { height: 210px; }
+    .footer-grid { flex-direction: column; align-items: flex-start; }
+    .footer-course { text-align: left; }
 }
 
-@media (max-width: 600px) {
-    .current-skills-grid,
-    .achievements-grid,
-    .evidence-grid {
+@media (max-width:600px) {
+    .current-skills-grid,.achievements-grid,.evidence-grid {
         grid-template-columns: 1fr;
     }
 
-    .gap-panel {
-        padding: 25px;
-    }
-
-    .gap-item {
-        gap: 14px;
-    }
-
-    .skills-reflection p {
-        font-size: 17px;
-    }
-
-    .roadmap {
-        padding-left: 48px;
-        gap: 22px;
-    }
-
-    .roadmap::before {
-        left: 17px;
-    }
+    .gap-panel { padding: 25px; }
+    .gap-item { gap: 14px; }
+    .skills-reflection p { font-size: 17px; }
+    .roadmap { padding-left: 48px; gap: 22px; }
+    .roadmap::before { left: 17px; }
 
     .roadmap-number {
         left: -48px;
@@ -1875,135 +1570,37 @@ footer p {
         border-width: 3px;
     }
 
-    .roadmap-card {
-        padding: 22px 18px;
-    }
-
-    .roadmap-header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 12px;
-    }
-
-    .roadmap-header h3 {
-        font-size: 21px;
-    }
-
-    .roadmap-icon {
-        width: 45px;
-        height: 45px;
-        font-size: 20px;
-    }
-
-    .roadmap-label {
-        letter-spacing: 1px;
-    }
-
-    .roadmap-goals li {
-        font-size: 13px;
-    }
-
-    .ultimate-goal {
-        padding: 35px 22px;
-    }
-
-    .ultimate-goal h3 {
-        font-size: 26px;
-    }
-
-    .achievement-content {
-        padding: 22px;
-    }
-
-    .achievement-content h3 {
-        font-size: 21px;
-    }
-
-    .certificate-preview {
-        height: 230px;
-    }
-
-    .achievement-note {
-        align-items: flex-start;
-        padding: 20px;
-    }
-
-    .reflection-card {
-        flex-direction: column;
-        gap: 18px;
-        padding: 24px;
-    }
-
-    .reflection-icon {
-        width: 52px;
-        height: 52px;
-        font-size: 22px;
-    }
-
-    .reflection-content h3 {
-        font-size: 22px;
-    }
-
-    .reflection-content p {
-        font-size: 14px;
-    }
-
-    .reflection-quote {
-        padding: 35px 24px;
-    }
-
-    .evidence-card {
-        padding: 24px;
-    }
-
-    .reference-card {
-        gap: 13px;
-        padding: 18px;
-        align-items: flex-start;
-    }
-
-    .reference-icon {
-        width: 42px;
-        height: 42px;
-        font-size: 18px;
-    }
-
-    .reference-content h3 {
-        font-size: 16px;
-    }
-
-    .reference-arrow {
-        width: 30px;
-        height: 30px;
-        font-size: 12px;
-    }
-
-    .reference-category {
-        letter-spacing: 0.8px;
-    }
-
-    .references-note {
-        align-items: flex-start;
-        padding: 20px;
-    }
+    .roadmap-card { padding: 22px 18px; }
+    .roadmap-header { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .roadmap-header h3 { font-size: 21px; }
+    .roadmap-icon { width: 45px; height: 45px; font-size: 20px; }
+    .roadmap-label { letter-spacing: 1px; }
+    .roadmap-goals li { font-size: 13px; }
+    .ultimate-goal { padding: 35px 22px; }
+    .ultimate-goal h3 { font-size: 26px; }
+    .achievement-content { padding: 22px; }
+    .achievement-content h3 { font-size: 21px; }
+    .certificate-preview { height: 230px; }
+    .achievement-note { align-items: flex-start; padding: 20px; }
+    .reflection-card { flex-direction: column; gap: 18px; padding: 24px; }
+    .reflection-icon { width: 52px; height: 52px; font-size: 22px; }
+    .reflection-content h3 { font-size: 22px; }
+    .reflection-content p { font-size: 14px; }
+    .reflection-quote { padding: 35px 24px; }
+    .evidence-card { padding: 24px; }
+    .reference-card { gap: 13px; padding: 18px; align-items: flex-start; }
+    .reference-icon { width: 42px; height: 42px; font-size: 18px; }
+    .reference-content h3 { font-size: 16px; }
+    .reference-arrow { width: 30px; height: 30px; font-size: 12px; }
+    .reference-category { letter-spacing: .8px; }
+    .references-note { align-items: flex-start; padding: 20px; }
 }
 
-@media (max-width: 500px) {
-    .container {
-        width: 90%;
-    }
-
-    .hero h1 {
-        font-size: 42px;
-    }
-
-    .hero h2 {
-        font-size: 18px;
-    }
-
-    .info-grid {
-        grid-template-columns: 1fr;
-    }
+@media (max-width:500px) {
+    .container { width: 90%; }
+    .hero h1 { font-size: 42px; }
+    .hero h2 { font-size: 18px; }
+    .info-grid { grid-template-columns: 1fr; }
 
     .info-item {
         border-right: none;
@@ -2011,57 +1608,21 @@ footer p {
         padding: 22px 10px;
     }
 
-    .info-item:last-child {
-        border-bottom: none;
-    }
-
-    .career-grid,
-    .future-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .card,
-    .personal-details {
-        padding: 24px;
-    }
-
-    .roadmap-card {
-        padding: 22px 18px;
-    }
-
-    .hero-buttons .btn {
-        width: 100%;
-    }
-
-    .personal-quote p {
-        font-size: 17px;
-    }
-
-    .education-card h3 {
-        font-size: 18px;
-    }
-
-    .cgpa-value {
-        font-size: 48px;
-    }
-
-    .selected-career-card {
-        padding: 40px 20px;
-    }
+    .info-item:last-child { border-bottom: none; }
+    .career-grid,.future-grid { grid-template-columns: 1fr; }
+    .card,.personal-details { padding: 24px; }
+    .roadmap-card { padding: 22px 18px; }
+    .hero-buttons .btn { width: 100%; }
+    .personal-quote p { font-size: 17px; }
+    .education-card h3 { font-size: 18px; }
+    .cgpa-value { font-size: 48px; }
+    .selected-career-card { padding: 40px 20px; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    * {
-        transition: none !important;
-    }
-
-    .profile-ring::before {
-        animation: none;
-    }
+@media (prefers-reduced-motion:reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+    .profile-ring::before { animation: none; }
 }
 </style>
 </head>
@@ -2081,8 +1642,7 @@ footer p {
             </div>
         </a>
 
-        <button class="menu-toggle"
-                id="menuToggle"
+        <button class="menu-toggle" id="menuToggle"
                 aria-label="Toggle navigation"
                 aria-expanded="false"
                 aria-controls="navMenu">
@@ -3160,6 +2720,126 @@ footer p {
 
         <div class="achievements-grid">
 
+            <!-- CISCO NETWORKING BASICS -->
+
+            <article class="achievement-card">
+
+                <div class="certificate-preview badge-preview">
+
+                    <img src="cisco-networking.png"
+                         alt="Cisco Networking Basics Digital Badge"
+                         class="certificate-image"
+                         loading="lazy">
+
+                </div>
+
+                <div class="achievement-content">
+
+                    <span class="achievement-category">
+                        Cisco Digital Badge
+                    </span>
+
+                    <h3>Networking Basics</h3>
+
+                    <p>
+                        Developed foundational knowledge of computer
+                        networking, network devices, communication
+                        protocols and basic network connectivity.
+                    </p>
+
+                    <div class="certificate-meta">
+
+                        <div>
+                            <i class="fa-solid fa-building-columns"></i>
+                            <span>Cisco Networking Academy</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-regular fa-calendar"></i>
+                            <span>Issued: 24 August 2026</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-certificate"></i>
+                            <span>Digital Badge</span>
+                        </div>
+
+                    </div>
+
+                    <a href="cisco-networking.png"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="certificate-button">
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        View Badge
+
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- CISCO INTRODUCTION TO CYBERSECURITY -->
+
+            <article class="achievement-card">
+
+                <div class="certificate-preview badge-preview">
+
+                    <img src="cisco-cybersecurity.png"
+                         alt="Cisco Introduction to Cybersecurity Digital Badge"
+                         class="certificate-image"
+                         loading="lazy">
+
+                </div>
+
+                <div class="achievement-content">
+
+                    <span class="achievement-category">
+                        Cisco Digital Badge
+                    </span>
+
+                    <h3>Introduction to Cybersecurity</h3>
+
+                    <p>
+                        Developed an understanding of cybersecurity
+                        fundamentals, common cyber threats,
+                        digital protection and online security.
+                    </p>
+
+                    <div class="certificate-meta">
+
+                        <div>
+                            <i class="fa-solid fa-building-columns"></i>
+                            <span>Cisco Networking Academy</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-regular fa-calendar"></i>
+                            <span>Issued: 13 August 2026</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-certificate"></i>
+                            <span>Digital Badge</span>
+                        </div>
+
+                    </div>
+
+                    <a href="cisco-cybersecurity.png"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="certificate-button">
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        View Badge
+
+                    </a>
+
+                </div>
+
+            </article>
+
             <!-- DEAN'S LIST -->
 
             <article class="achievement-card">
@@ -3199,61 +2879,6 @@ footer p {
                         <div>
                             <i class="fa-regular fa-calendar"></i>
                             <span>Semester / Year: To be added</span>
-                        </div>
-
-                    </div>
-
-                    <span class="certificate-button pending">
-                        <i class="fa-regular fa-file-image"></i>
-                        Certificate Pending
-                    </span>
-
-                </div>
-
-            </article>
-
-            <!-- CYBERSECURITY AND IT -->
-
-            <article class="achievement-card">
-
-                <div class="certificate-preview">
-
-                    <div class="certificate-placeholder-icon">
-                        <i class="fa-solid fa-shield-halved"></i>
-                    </div>
-
-                    <span class="certificate-preview-label">
-                        Certificate Preview
-                    </span>
-
-                </div>
-
-                <div class="achievement-content">
-
-                    <span class="achievement-category">
-                        Technical Development
-                    </span>
-
-                    <h3>Cybersecurity &amp; IT Certifications</h3>
-
-                    <p>
-                        Technical certifications and learning
-                        activities related to cybersecurity,
-                        information technology and computing,
-                        including Cisco Networking Academy
-                        (NetAcad).
-                    </p>
-
-                    <div class="certificate-meta">
-
-                        <div>
-                            <i class="fa-solid fa-building-columns"></i>
-                            <span>Issuing Organisation: To be added</span>
-                        </div>
-
-                        <div>
-                            <i class="fa-regular fa-calendar"></i>
-                            <span>Year: To be added</span>
                         </div>
 
                     </div>
@@ -3380,8 +3005,9 @@ footer p {
             <i class="fa-solid fa-folder-open"></i>
 
             <p>
-                Supporting certificates and academic
-                evidence will be added to this collection.
+                This collection includes my Cisco Networking
+                Academy digital badges. Additional supporting
+                certificates and academic evidence will be added.
             </p>
 
         </div>
@@ -3531,8 +3157,6 @@ footer p {
 
         </div>
 
-        <!-- SUPPORTING EVIDENCE -->
-
         <h3 class="references-subheading">
             Supporting Evidence
         </h3>
@@ -3570,7 +3194,7 @@ footer p {
 
                 <p>
                     Technical certificates, Cisco Networking
-                    Academy (NetAcad) certificates and
+                    Academy (NetAcad) digital badges and
                     other continuous learning activities.
                 </p>
 
@@ -3582,8 +3206,6 @@ footer p {
             </article>
 
         </div>
-
-        <!-- REFERENCES AND LEARNING RESOURCES -->
 
         <h3 class="references-subheading">
             References &amp; Learning Resources
