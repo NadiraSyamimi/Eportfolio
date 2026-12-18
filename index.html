@@ -7,7 +7,9 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <style>
@@ -891,7 +893,7 @@
             line-height: 1.8;
         }
 
-        /* UPDATED SKILLS AND GAPS */
+        /* SKILLS AND GAPS */
 
         .skills-subheading {
             color: var(--primary);
@@ -1000,6 +1002,170 @@
             font-style: italic;
             max-width: 850px;
             margin: auto;
+        }
+
+        /* PERSONAL CAREER DEVELOPMENT PLAN */
+
+        .roadmap {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+            padding-left: 75px;
+        }
+
+        .roadmap::before {
+            content: '';
+            position: absolute;
+            left: 25px;
+            top: 25px;
+            bottom: 40px;
+            width: 2px;
+            background: linear-gradient(
+                to bottom,
+                var(--primary),
+                var(--secondary)
+            );
+        }
+
+        .roadmap-item {
+            position: relative;
+        }
+
+        .roadmap-number {
+            position: absolute;
+            left: -75px;
+            top: 25px;
+            width: 52px;
+            height: 52px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            background: var(--primary);
+            color: white;
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 19px;
+            font-weight: 600;
+            border: 4px solid var(--background);
+            box-shadow: 0 0 0 2px var(--secondary);
+        }
+
+        .roadmap-card {
+            border-left: 4px solid var(--secondary);
+            padding: 32px 35px;
+        }
+
+        .roadmap-header {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 22px;
+        }
+
+        .roadmap-icon {
+            width: 58px;
+            height: 58px;
+            flex-shrink: 0;
+            border-radius: 10px;
+            display: grid;
+            place-items: center;
+            background: var(--blush);
+            color: var(--primary);
+            font-size: 24px;
+            transition: 0.3s ease;
+        }
+
+        .roadmap-card:hover .roadmap-icon {
+            background: var(--primary);
+            color: white;
+        }
+
+        .roadmap-label {
+            display: block;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--primary);
+            margin-bottom: 7px;
+        }
+
+        .roadmap-header h3 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 25px;
+            font-weight: 500;
+            color: var(--text);
+            margin-bottom: 0;
+        }
+
+        .roadmap-goals {
+            list-style: none;
+            border-top: 1px solid var(--border);
+            padding-top: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .roadmap-goals li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .roadmap-goals i {
+            color: var(--primary);
+            margin-top: 6px;
+            flex-shrink: 0;
+            font-size: 14px;
+        }
+
+        .ultimate-goal {
+            margin-top: 35px;
+            padding: 42px 30px;
+            background: linear-gradient(135deg,#794653,#A66E7D);
+            border-radius: 10px;
+            color: white;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(121,70,83,0.15);
+        }
+
+        .ultimate-goal-icon {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.15);
+            display: grid;
+            place-items: center;
+            margin: 0 auto 20px;
+            font-size: 27px;
+        }
+
+        .ultimate-goal-label {
+            display: block;
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 2.5px;
+            color: #F1DCE3;
+            margin-bottom: 10px;
+        }
+
+        .ultimate-goal h3 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 30px;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .ultimate-goal p {
+            max-width: 700px;
+            margin: auto;
+            color: #F5E9EC;
+            font-size: 15px;
+            line-height: 1.9;
         }
 
         /* CONTENT PLACEHOLDERS */
@@ -1181,6 +1347,59 @@
             .skills-reflection p {
                 font-size: 17px;
             }
+
+            .roadmap {
+                padding-left: 48px;
+                gap: 22px;
+            }
+
+            .roadmap::before {
+                left: 17px;
+            }
+
+            .roadmap-number {
+                left: -48px;
+                width: 36px;
+                height: 36px;
+                font-size: 14px;
+                border-width: 3px;
+            }
+
+            .roadmap-card {
+                padding: 22px 18px;
+            }
+
+            .roadmap-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+            }
+
+            .roadmap-header h3 {
+                font-size: 21px;
+            }
+
+            .roadmap-icon {
+                width: 45px;
+                height: 45px;
+                font-size: 20px;
+            }
+
+            .roadmap-label {
+                letter-spacing: 1px;
+            }
+
+            .roadmap-goals li {
+                font-size: 13px;
+            }
+
+            .ultimate-goal {
+                padding: 35px 22px;
+            }
+
+            .ultimate-goal h3 {
+                font-size: 26px;
+            }
         }
 
         @media (max-width: 500px) {
@@ -1219,6 +1438,10 @@
             .card,
             .personal-details {
                 padding: 24px;
+            }
+
+            .roadmap-card {
+                padding: 22px 18px;
             }
 
             .hero-buttons .btn {
@@ -1519,102 +1742,75 @@
                         <h3>Personal Profile</h3>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-regular fa-user"></i>
                                 Full Name
                             </small>
-
                             <p>Wan Nur Nadira Syamimi</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-cake-candles"></i>
                                 Age
                             </small>
-
                             <p>22 years old</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-location-dot"></i>
                                 Hometown
                             </small>
-
                             <p>Kelantan, Malaysia</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-building-columns"></i>
                                 University
                             </small>
-
                             <p>Universiti Sultan Zainal Abidin (UniSZA)</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-graduation-cap"></i>
                                 Field of Study
                             </small>
-
                             <p>Computer Science</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-network-wired"></i>
                                 Specialisation
                             </small>
-
                             <p>Computer Network Security</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-book-open"></i>
                                 Academic Level
                             </small>
-
                             <p>Year 2 / Semester 3</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-heart"></i>
                                 Areas of Interest
                             </small>
-
                             <p>Network Security &amp; System Development</p>
-
                         </div>
 
                         <div class="detail-row">
-
                             <small>
                                 <i class="fa-solid fa-bullseye"></i>
                                 Career Aspiration
                             </small>
-
                             <p>Cybersecurity Analyst</p>
-
                         </div>
 
                     </div>
@@ -1779,37 +1975,25 @@
                             <div class="education-meta">
 
                                 <div>
-
                                     <i class="fa-solid fa-building-columns"></i>
-
                                     <span>
                                         Universiti Sultan Zainal Abidin (UniSZA)
                                     </span>
-
                                 </div>
 
                                 <div>
-
                                     <i class="fa-regular fa-calendar"></i>
-
                                     <span>Duration: 2.5 years</span>
-
                                 </div>
 
                                 <div>
-
                                     <i class="fa-solid fa-book-open"></i>
-
                                     <span>Year 2 / Semester 3</span>
-
                                 </div>
 
                                 <div>
-
                                     <i class="fa-solid fa-circle-check"></i>
-
                                     <span>Status: Currently Pursuing</span>
-
                                 </div>
 
                             </div>
@@ -1879,29 +2063,20 @@
                             <div class="education-meta">
 
                                 <div>
-
                                     <i class="fa-solid fa-building-columns"></i>
-
                                     <span>
                                         Universiti Sultan Zainal Abidin (UniSZA)
                                     </span>
-
                                 </div>
 
                                 <div>
-
                                     <i class="fa-regular fa-calendar"></i>
-
                                     <span>Duration: 2.5 years</span>
-
                                 </div>
 
                                 <div>
-
                                     <i class="fa-solid fa-circle-check"></i>
-
                                     <span>Status: Completed</span>
-
                                 </div>
 
                             </div>
@@ -2196,7 +2371,7 @@
 
         </section>
 
-        <!-- UPDATED SKILLS AND GAPS -->
+        <!-- SKILLS AND GAPS -->
 
         <section class="section section-alt" id="skills">
 
@@ -2378,7 +2553,7 @@
 
         </section>
 
-        <!-- DEVELOPMENT PLAN -->
+        <!-- PERSONAL CAREER DEVELOPMENT PLAN -->
 
         <section class="section" id="development">
 
@@ -2393,25 +2568,271 @@
                     <h2>Personal Career Development Plan</h2>
 
                     <p>
-                        My roadmap towards achieving my
-                        professional career goals.
+                        My roadmap towards becoming a
+                        Cybersecurity Analyst.
                     </p>
 
                     <div class="heading-line"></div>
 
                 </div>
 
-                <div class="content-placeholder">
+                <div class="roadmap">
 
-                    <h3>
+                    <!-- SHORT-TERM GOALS -->
 
-                        <i class="fa-solid fa-route"></i>
+                    <div class="roadmap-item">
 
-                        Career Roadmap
+                        <div class="roadmap-number">
+                            01
+                        </div>
 
-                    </h3>
+                        <article class="card roadmap-card">
 
-                    <p>Content to be added.</p>
+                            <div class="roadmap-header">
+
+                                <div class="roadmap-icon">
+                                    <i class="fa-solid fa-book-open"></i>
+                                </div>
+
+                                <div>
+
+                                    <span class="roadmap-label">
+                                        Short-Term Goals
+                                    </span>
+
+                                    <h3>During University Studies</h3>
+
+                                </div>
+
+                            </div>
+
+                            <ul class="roadmap-goals">
+
+                                <li>
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                    <span>
+                                        Strengthen computer networking
+                                        fundamentals.
+                                    </span>
+
+                                </li>
+
+                                <li>
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                    <span>
+                                        Improve network configuration
+                                        and troubleshooting skills.
+                                    </span>
+
+                                </li>
+
+                                <li>
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                    <span>
+                                        Gain practical experience with
+                                        cybersecurity tools.
+                                    </span>
+
+                                </li>
+
+                                <li>
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                    <span>
+                                        Successfully complete my degree.
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+                        </article>
+
+                    </div>
+
+                    <!-- MEDIUM-TERM GOALS -->
+
+                    <div class="roadmap-item">
+
+                        <div class="roadmap-number">
+                            02
+                        </div>
+
+                        <article class="card roadmap-card">
+
+                            <div class="roadmap-header">
+
+                                <div class="roadmap-icon">
+                                    <i class="fa-solid fa-briefcase"></i>
+                                </div>
+
+                                <div>
+
+                                    <span class="roadmap-label">
+                                        Medium-Term Goals
+                                    </span>
+
+                                    <h3>
+                                        1–3 Years After Graduation
+                                    </h3>
+
+                                </div>
+
+                            </div>
+
+                            <ul class="roadmap-goals">
+
+                                <li>
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                    <span>
+                                        Gain industry experience
+                                        in cybersecurity.
+                                    </span>
+
+                                </li>
+
+                                <li>
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                    <span>
+                                        Pursue relevant professional
+                                        certifications.
+                                    </span>
+
+                                </li>
+
+                                <li>
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                    <span>
+                                        Develop practical threat analysis
+                                        and incident response skills.
+                                    </span>
+
+                                </li>
+
+                                <li>
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                    <span>
+                                        Secure a position as a
+                                        Cybersecurity Analyst.
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+                        </article>
+
+                    </div>
+
+                    <!-- LONG-TERM GOALS -->
+
+                    <div class="roadmap-item">
+
+                        <div class="roadmap-number">
+                            03
+                        </div>
+
+                        <article class="card roadmap-card">
+
+                            <div class="roadmap-header">
+
+                                <div class="roadmap-icon">
+                                    <i class="fa-solid fa-bullseye"></i>
+                                </div>
+
+                                <div>
+
+                                    <span class="roadmap-label">
+                                        Long-Term Goals
+                                    </span>
+
+                                    <h3>
+                                        3–5 Years After Graduation
+                                    </h3>
+
+                                </div>
+
+                            </div>
+
+                            <ul class="roadmap-goals">
+
+                                <li>
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                    <span>
+                                        Advance towards a senior
+                                        cybersecurity role.
+                                    </span>
+
+                                </li>
+
+                                <li>
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                    <span>
+                                        Develop expertise in advanced
+                                        cybersecurity practices.
+                                    </span>
+
+                                </li>
+
+                                <li>
+
+                                    <i class="fa-solid fa-circle-check"></i>
+
+                                    <span>
+                                        Continuously adapt to emerging
+                                        technologies and threats.
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <!-- ULTIMATE CAREER GOAL -->
+
+                <div class="ultimate-goal">
+
+                    <div class="ultimate-goal-icon">
+
+                        <i class="fa-solid fa-flag"></i>
+
+                    </div>
+
+                    <span class="ultimate-goal-label">
+                        MY PROFESSIONAL ASPIRATION
+                    </span>
+
+                    <h3>My Ultimate Goal</h3>
+
+                    <p>
+                        To become a competent and knowledgeable
+                        cybersecurity professional who contributes
+                        to a safer digital environment.
+                    </p>
 
                 </div>
 
