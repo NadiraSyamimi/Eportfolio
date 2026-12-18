@@ -314,6 +314,7 @@
             from {
                 transform: rotate(0deg);
             }
+
             to {
                 transform: rotate(360deg);
             }
@@ -723,7 +724,7 @@
             color: #F5E9EC;
         }
 
-        /* NEW CAREER EXPLORATION */
+        /* CAREER EXPLORATION */
 
         .career-grid {
             display: grid;
@@ -784,6 +785,63 @@
             color: var(--muted);
             font-size: 14px;
             line-height: 1.8;
+        }
+
+        /* NEW SELECTED CAREER */
+
+        .selected-career-card {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #794653, #A66E7D);
+            color: white;
+            text-align: center;
+            padding: 50px 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 30px rgba(121, 70, 83, 0.15);
+        }
+
+        .selected-career-icon {
+            width: 85px;
+            height: 85px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            margin: 0 auto 25px;
+            font-size: 35px;
+            color: white;
+        }
+
+        .selected-career-label {
+            font-size: 11px;
+            letter-spacing: 3px;
+            font-weight: 600;
+            color: #F1DCE3;
+            margin-bottom: 15px;
+        }
+
+        .selected-career-card h3 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(28px, 4vw, 40px);
+            font-weight: 500;
+            margin-bottom: 15px;
+            color: white;
+        }
+
+        .selected-career-card p {
+            color: #F5E9EC;
+            font-size: 15px;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .career-reason {
+            border-left: 4px solid var(--secondary);
+        }
+
+        .career-reason h3 {
+            color: var(--primary);
         }
 
         /* TECHNICAL SKILLS */
@@ -1013,6 +1071,10 @@
 
             .cgpa-value {
                 font-size: 48px;
+            }
+
+            .selected-career-card {
+                padding: 40px 20px;
             }
         }
 
@@ -1659,7 +1721,7 @@
 
         </section>
 
-        <!-- UPDATED CAREER EXPLORATION -->
+        <!-- CAREER EXPLORATION -->
 
         <section class="section" id="career">
 
@@ -1762,7 +1824,7 @@
 
         </section>
 
-        <!-- SELECTED CAREER -->
+        <!-- UPDATED SELECTED CAREER -->
 
         <section class="section section-alt" id="selected-career">
 
@@ -1785,16 +1847,49 @@
 
                 </div>
 
-                <article class="card">
+                <!-- MAIN CAREER CARD -->
 
-                    <div class="icon-box">
+                <article class="card selected-career-card">
+
+                    <div class="selected-career-icon">
+
                         <i class="fa-solid fa-shield-halved"></i>
+
+                    </div>
+
+                    <div class="selected-career-label">
+
+                        MY CAREER ASPIRATION
+
                     </div>
 
                     <h3>Cybersecurity Analyst</h3>
 
                     <p>
-                        My selected career is Cybersecurity Analyst.
+                        Protecting digital systems and networks
+                        against cyber threats.
+                    </p>
+
+                </article>
+
+                <!-- REASON FOR CHOOSING THIS CAREER -->
+
+                <article class="card career-reason">
+
+                    <div class="icon-box">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </div>
+
+                    <h3>Why I Chose This Career</h3>
+
+                    <p>
+                        I chose this career because it aligns with my
+                        academic background and interests in network
+                        security and system development. I aspire to
+                        contribute to creating a safer and more secure
+                        digital environment.
                     </p>
 
                 </article>
